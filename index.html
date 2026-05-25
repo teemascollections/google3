@@ -1,0 +1,2035 @@
+<!DOCTYPE html>
+<html lang="en" id="htmlRoot">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--
+  ╔══════════════════════════════════════════════════════════════════════════╗
+  ║  TEEMA'S COLLECTIONS — PREMIUM LUXURY ECOMMERCE v2.0                    ║
+  ║  ──────────────────────────────────────────────────────────────────────  ║
+  ║  QUICK FIND GUIDE — search these exact words:                            ║
+  ║  🎨 COLORS        → :root {                                              ║
+  ║  ⚙️  ALL SETTINGS  → const SETTINGS =                                    ║
+  ║  📊 CSV LINK      → csvUrl:                                              ║
+  ║  📱 WHATSAPP      → waNumber:                                            ║
+  ║  💳 PAYSTACK      → paystackKey:                                         ║
+  ║  🖼️  IMAGES        → CHANGE IMAGE HERE                                   ║
+  ║  🗂️  CATEGORIES    → EDIT_CATEGORIES                                     ║
+  ║  🃏 MOOD CARDS    → EDIT_MOOD_CARD                                       ║
+  ║  🔐 ADMIN PANEL   → Open /admin.html in your browser                     ║
+  ╚══════════════════════════════════════════════════════════════════════════╝
+  -->
+
+  <!-- SEO META TAGS ════════════════════════════════════════════ -->
+  <title>Teema's Collections | Feminine Luxury Thrift – Nigeria</title>
+  <meta name="description" content="Teema's Collections is Nigeria's Feminine Luxury Thrift brand. Shop classy, elegant and affordable luxury clothing for women. Hey my queens – style that fits your royalty." />
+  <meta name="keywords" content="luxury thrift Nigeria, affordable luxury fashion Nigeria, feminine fashion Nigeria, thrift store Nigeria, classy affordable clothes Nigeria, Teema's Collections, women's fashion Nigeria" />
+  <meta name="author" content="Teema's Collections" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://teemascollections.netlify.app/" />
+  <meta http-equiv="content-language" content="en-NG" />
+  <meta name="geo.region" content="NG" />
+  <meta name="geo.country" content="Nigeria" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_NG" />
+  <meta property="og:url" content="https://teemascollections.netlify.app/" />
+  <meta property="og:title" content="Teema's Collections | Feminine Luxury Thrift – Nigeria" />
+  <meta property="og:description" content="Classy. Elegant. Affordable. Shop Nigeria's finest feminine luxury thrift brand. Hey my queens – your wardrobe upgrade starts here." />
+  <meta property="og:site_name" content="Teema's Collections" />
+  <!-- CHANGE IMAGE HERE (og:image shown when link is shared on WhatsApp/Facebook) -->
+  <meta property="og:image" content="https://res.cloudinary.com/dqbdcvsmr/image/upload/v1779242719/Logo_50_ajimg1.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Teema's Collections | Feminine Luxury Thrift" />
+  <meta name="twitter:description" content="Nigeria's Feminine Luxury Thrift brand. Classy, elegant & affordable. Shop now." />
+  <!-- CHANGE IMAGE HERE (twitter:image) -->
+  <meta name="twitter:image" content="https://res.cloudinary.com/dqbdcvsmr/image/upload/v1779242719/Logo_50_ajimg1.jpg" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "Teema's Collections",
+    "description": "Nigeria's Feminine Luxury Thrift brand – classy, elegant and affordable clothing for women.",
+    "url": "https://teemascollections.netlify.app",
+    "logo": "https://res.cloudinary.com/dqbdcvsmr/image/upload/v1779233956/Logo_hyry63.png",
+    "image": "https://res.cloudinary.com/dqbdcvsmr/image/upload/v1779242719/Logo_50_ajimg1.jpg",
+    "telephone": "+2348039567566",
+    "contactPoint": { "@type": "ContactPoint", "contactType": "customer service", "url": "https://wa.me/2348039567566", "availableLanguage": "English" },
+    "sameAs": ["https://www.instagram.com/TEEMAS_COLLECTIONS_NG", "https://www.tiktok.com/@TEEMASCOLLECTIONS1"],
+    "areaServed": { "@type": "Country", "name": "Nigeria" },
+    "currenciesAccepted": "NGN",
+    "paymentAccepted": "Credit Card, Bank Transfer",
+    "priceRange": "₦₦",
+    "openingHours": "Mo-Sa 09:00-18:00"
+  }
+  </script>
+
+  <!-- Paystack -->
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════════════
+       🎨 BRAND COLORS
+    ════════════════════════════════════════════════ */
+    :root {
+      --purple:       #5B2D8E;
+      --purple-deep:  #3B1A63;
+      --purple-light: #8B5CC8;
+      --purple-mist:  #F0E8FA;
+      --black:        #0D0D0D;
+      --white:        #FFFFFF;
+      --off-white:    #FAF8FC;
+      --gold:         #C9A84C;
+      --text-muted:   #7B6A90;
+      --border:       rgba(91,45,142,0.15);
+      --shadow-sm:    0 4px 16px rgba(91,45,142,0.08);
+      --shadow-md:    0 8px 32px rgba(91,45,142,0.12);
+      --shadow-lg:    0 16px 48px rgba(91,45,142,0.18);
+      --radius:       0px;
+      --transition:   0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ── DARK MODE ──────────────────────────────── */
+    html.dark {
+      --off-white:    #110c1a;
+      --white:        #1c1429;
+      --black:        #f0ebfa;
+      --border:       rgba(139,92,200,0.22);
+      --text-muted:   #a390c0;
+      --purple-mist:  #281840;
+      --shadow-sm:    0 4px 16px rgba(0,0,0,0.3);
+      --shadow-md:    0 8px 32px rgba(0,0,0,0.4);
+      --shadow-lg:    0 16px 48px rgba(0,0,0,0.5);
+    }
+    html.dark .navbar { background: rgba(28,20,41,0.97); }
+    html.dark .announcement { background: var(--purple-deep); }
+    html.dark .quote-strip { background: var(--white); }
+    html.dark footer { background: #0a0711; }
+    html.dark .cart-sidebar,
+    html.dark .info-modal,
+    html.dark .quick-view-box,
+    html.dark .modal-box,
+    html.dark .mobile-nav { background: #1c1429; }
+    html.dark .cart-footer { background: #150f20; }
+    html.dark .newsletter { background: var(--purple-mist); }
+    html.dark .delivery-form input,
+    html.dark .delivery-form textarea,
+    html.dark .newsletter-form input { background: var(--white); color: var(--black); }
+    html.dark .product-card { background: var(--white); }
+    html.dark .recently-viewed { background: var(--white); }
+    html.dark .search-overlay { background: rgba(0,0,0,0.92); }
+    html.dark .search-box input { background: #281840; color: var(--black); border-color: var(--border); }
+
+    /* ── RESET & BASE ───────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Jost', sans-serif; background: var(--off-white); color: var(--black); overflow-x: hidden; transition: background var(--transition), color var(--transition); }
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    h1,h2,h3,h4 { font-family: 'Cormorant Garamond', serif; font-weight: 400; line-height: 1.15; }
+    .container { max-width: 1260px; margin: 0 auto; padding: 0 2rem; }
+    .tag { font-family: 'Jost', sans-serif; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.25em; text-transform: uppercase; color: var(--purple-light); }
+
+    /* ── BUTTONS ────────────────────────────────── */
+    .btn-primary { display: inline-block; background: var(--purple); color: var(--white); font-family: 'Jost', sans-serif; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.85rem 2.2rem; border: 1px solid var(--purple); cursor: pointer; transition: background var(--transition), transform 0.2s, box-shadow 0.2s; }
+    .btn-primary:hover { background: var(--purple-deep); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .btn-outline { display: inline-block; background: transparent; color: var(--purple); font-family: 'Jost', sans-serif; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; padding: 0.85rem 2.2rem; border: 1px solid var(--purple); cursor: pointer; transition: background var(--transition), color var(--transition), transform 0.2s; }
+    .btn-outline:hover { background: var(--purple); color: var(--white); transform: translateY(-2px); }
+
+    /* ── ANNOUNCEMENT BAR ───────────────────────── */
+    .announcement { background: var(--purple-deep); color: var(--white); text-align: center; font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; padding: 0.6rem 1rem; }
+
+    /* ── NAVBAR ─────────────────────────────────── */
+    .navbar { position: sticky; top: 0; z-index: 1000; background: rgba(255,255,255,0.97); backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); transition: box-shadow var(--transition), background var(--transition); }
+    .navbar.scrolled { box-shadow: var(--shadow-md); }
+    .navbar-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 1rem; }
+    .logo { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 600; color: var(--purple-deep); letter-spacing: 0.05em; white-space: nowrap; cursor: pointer; }
+    .logo span { color: var(--gold); }
+    .nav-links { display: flex; gap: 2rem; align-items: center; }
+    .nav-links a { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--black); transition: color 0.2s; position: relative; }
+    .nav-links a::after { content:''; position:absolute; bottom:-3px; left:0; width:0; height:1px; background:var(--purple); transition:width 0.3s; }
+    .nav-links a:hover { color: var(--purple); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-icons { display: flex; align-items: center; gap: 0.9rem; }
+    .nav-icons button { background: none; border: none; cursor: pointer; font-size: 1.05rem; color: var(--black); transition: color 0.2s, transform 0.2s; padding: 0.3rem; }
+    .nav-icons button:hover { color: var(--purple); transform: scale(1.1); }
+    .cart-btn { position: relative; }
+    .cart-count { position:absolute; top:-6px; right:-8px; background:var(--purple); color:#fff; font-size:0.55rem; width:16px; height:16px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Jost',sans-serif; font-weight:600; transition: transform 0.2s; }
+    .cart-count.bump { animation: bump 0.3s ease; }
+    @keyframes bump { 0%,100%{transform:scale(1)} 50%{transform:scale(1.35)} }
+    .wishlist-count { position:absolute; top:-6px; right:-8px; background:var(--gold); color:#fff; font-size:0.55rem; width:16px; height:16px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Jost',sans-serif; font-weight:600; }
+    .hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; background:none; border:none; padding:0.3rem; }
+    .hamburger span { display:block; width:22px; height:1.5px; background:var(--black); transition:all 0.3s; }
+
+    /* ── HERO ───────────────────────────────────── */
+    .hero { min-height:calc(100vh - 70px); display:grid; grid-template-columns:1fr 1fr; overflow:hidden; }
+    .hero-text { display:flex; flex-direction:column; justify-content:center; padding:5rem 4rem 5rem 5rem; background:var(--off-white); }
+    .hero-text .tag { margin-bottom:1.5rem; }
+    .hero-text h1 { font-size:clamp(3rem,5vw,5.5rem); color:var(--black); line-height:1.05; margin-bottom:1.8rem; }
+    .hero-text h1 em { font-style:italic; color:var(--purple); }
+    .hero-text p { font-size:0.95rem; color:var(--text-muted); line-height:1.8; max-width:380px; margin-bottom:2.5rem; }
+    .hero-btns { display:flex; gap:1rem; flex-wrap:wrap; }
+    .hero-image { position:relative; overflow:hidden; background:var(--purple-deep); }
+    .hero-image img { width:100%; height:100%; object-fit:cover; opacity:0.88; transition:transform 8s ease; }
+    .hero-image:hover img { transform:scale(1.04); }
+    .hero-badge { position:absolute; bottom:2.5rem; left:2.5rem; background:rgba(255,255,255,0.12); backdrop-filter:blur(8px); border:1px solid rgba(255,255,255,0.25); color:var(--white); padding:1rem 1.5rem; }
+    .hero-badge p { font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; opacity:0.8; margin-bottom:0.3rem; }
+    .hero-badge strong { font-family:'Cormorant Garamond',serif; font-size:1.2rem; font-weight:400; font-style:italic; }
+    .scroll-hint { display:flex; align-items:center; gap:0.6rem; font-size:0.6rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--text-muted); margin-top:3rem; animation:bounce 2s infinite; }
+    .scroll-hint::before { content:''; display:block; width:1px; height:36px; background:var(--purple-light); }
+    @keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(6px)} }
+
+    /* ── MARQUEE ────────────────────────────────── */
+    .marquee-bar { background:var(--purple); color:var(--white); padding:0.75rem 0; overflow:hidden; }
+    .marquee-track { display:flex; animation:marquee 28s linear infinite; width:max-content; }
+    .marquee-track span { font-size:0.65rem; letter-spacing:0.25em; text-transform:uppercase; white-space:nowrap; padding:0 2.5rem; }
+    .marquee-track span::before { content:'✦'; margin-right:2.5rem; }
+    @keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+
+    /* ── QUOTE STRIP ────────────────────────────── */
+    .quote-strip { text-align:center; padding:5rem 2rem; background:var(--white); }
+    .quote-strip blockquote { font-family:'Cormorant Garamond',serif; font-size:clamp(1.6rem,3vw,2.8rem); font-style:italic; color:var(--purple-deep); max-width:800px; margin:0 auto 1rem; line-height:1.4; }
+    .quote-strip cite { font-size:0.65rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--text-muted); }
+
+    /* ── MOOD GRID ──────────────────────────────── */
+    .mood-section { padding:6rem 0; background:var(--off-white); }
+    .section-header { text-align:center; margin-bottom:4rem; }
+    .section-header .tag { display:block; margin-bottom:0.8rem; }
+    .section-header h2 { font-size:clamp(2.2rem,4vw,3.8rem); }
+    .mood-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem; }
+    .mood-card { position:relative; overflow:hidden; aspect-ratio:3/4; cursor:pointer; }
+    .mood-card img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease; }
+    .mood-card:hover img { transform:scale(1.07); }
+    .mood-card-overlay { position:absolute; inset:0; background:linear-gradient(to top,rgba(59,26,99,0.75) 0%,transparent 55%); display:flex; flex-direction:column; justify-content:flex-end; padding:1.8rem; transition:background 0.3s; }
+    .mood-card:hover .mood-card-overlay { background:linear-gradient(to top,rgba(59,26,99,0.88) 0%,rgba(91,45,142,0.2) 100%); }
+    .mood-card-overlay .tag { color:var(--gold); margin-bottom:0.5rem; }
+    .mood-card-overlay h3 { color:var(--white); font-size:1.4rem; margin-bottom:0.8rem; }
+    .mood-card-overlay p { font-size:0.75rem; color:rgba(255,255,255,0.75); line-height:1.6; margin-bottom:1rem; display:none; }
+    .mood-card:hover .mood-card-overlay p { display:block; }
+    .mood-link { font-size:0.6rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); border:none; border-bottom:1px solid var(--gold); padding-bottom:2px; display:inline-block; transition:opacity 0.2s; background:none; cursor:pointer; font-family:'Jost',sans-serif; }
+    .mood-link:hover { opacity:0.75; }
+
+    /* ── PRODUCTS SECTION ───────────────────────── */
+    .products-section { padding:6rem 0; background:var(--white); }
+    .products-controls { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:2rem; }
+    .filters { display:flex; justify-content:center; gap:0.6rem; flex-wrap:wrap; min-height:42px; align-items:center; flex:1; }
+    .filter-btn { font-family:'Jost',sans-serif; font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; padding:0.55rem 1.4rem; border:1px solid var(--border); background:transparent; color:var(--text-muted); cursor:pointer; transition:all 0.25s; }
+    .filter-btn:hover,.filter-btn.active { background:var(--purple); color:var(--white); border-color:var(--purple); }
+    .sort-select { font-family:'Jost',sans-serif; font-size:0.65rem; letter-spacing:0.1em; padding:0.55rem 1rem; border:1px solid var(--border); background:var(--white); color:var(--black); cursor:pointer; outline:none; }
+    .products-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:2rem; }
+
+    /* ── PRODUCT CARD ───────────────────────────── */
+    .product-card { background:var(--white); border:1px solid var(--border); overflow:hidden; transition:box-shadow var(--transition),transform var(--transition); }
+    .product-card:hover { box-shadow:var(--shadow-lg); transform:translateY(-5px); }
+    .product-image-wrap { position:relative; overflow:hidden; aspect-ratio:3/4; background:var(--purple-mist); }
+    .product-image-wrap img { width:100%; height:100%; object-fit:cover; transition:transform 0.6s ease; }
+    .product-card:hover .product-image-wrap img { transform:scale(1.06); }
+    .product-badge { position:absolute; top:1rem; left:1rem; background:var(--purple); color:var(--white); font-size:0.58rem; letter-spacing:0.15em; text-transform:uppercase; padding:0.3rem 0.7rem; z-index:2; }
+    .product-badge.sold { background:var(--black); }
+    /* Wishlist button */
+    .wishlist-btn { position:absolute; top:0.9rem; right:0.9rem; z-index:3; background:rgba(255,255,255,0.9); border:none; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1rem; cursor:pointer; transition:all 0.2s; box-shadow:0 2px 8px rgba(0,0,0,0.1); }
+    .wishlist-btn:hover { background:var(--purple); color:#fff; transform:scale(1.1); }
+    .wishlist-btn.active { background:var(--purple); color:#fff; }
+    /* Quick view btn */
+    .quick-view-trigger { position:absolute; bottom:0; left:0; right:0; background:rgba(91,45,142,0.9); color:var(--white); font-family:'Jost',sans-serif; font-size:0.62rem; letter-spacing:0.2em; text-transform:uppercase; padding:0.7rem; text-align:center; border:none; cursor:pointer; transform:translateY(100%); transition:transform 0.3s ease; }
+    .product-card:hover .quick-view-trigger { transform:translateY(0); }
+    /* Add to cart overlay */
+    .product-actions { position:absolute; bottom:40px; left:0; right:0; background:rgba(59,26,99,0.92); display:flex; flex-direction:column; gap:0.5rem; padding:1rem; transform:translateY(100%); transition:transform 0.35s ease; }
+    .product-card:hover .product-actions { transform:translateY(0); }
+    .product-actions a,.product-actions button { display:flex; align-items:center; justify-content:center; gap:0.4rem; text-align:center; font-family:'Jost',sans-serif; font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; padding:0.7rem; cursor:pointer; border:none; transition:background 0.2s; }
+    .btn-buy { background:var(--gold); color:var(--black); }
+    .btn-buy:hover { background:#b8943e; }
+    .btn-wa { background:rgba(37,211,102,0.18); color:var(--white); border:1px solid rgba(37,211,102,0.4) !important; }
+    .btn-wa:hover { background:rgba(37,211,102,0.32); }
+    /* Product info */
+    .product-info { padding:1.2rem 1.2rem 1.4rem; }
+    .product-category { font-size:0.58rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--purple-light); margin-bottom:0.4rem; }
+    .product-name { font-family:'Cormorant Garamond',serif; font-size:1.15rem; color:var(--black); margin-bottom:0.5rem; }
+    .product-price { font-family:'Jost',sans-serif; font-size:1rem; font-weight:600; color:var(--purple); }
+    .product-desc { font-size:0.78rem; color:var(--text-muted); line-height:1.6; margin-top:0.4rem; }
+    .product-sizes { display:flex; gap:0.4rem; flex-wrap:wrap; margin-top:0.6rem; }
+    .size-chip { font-size:0.58rem; letter-spacing:0.1em; text-transform:uppercase; padding:0.2rem 0.5rem; border:1px solid var(--border); color:var(--text-muted); }
+    .no-products { grid-column:1/-1; text-align:center; padding:4rem; color:var(--text-muted); font-family:'Cormorant Garamond',serif; font-size:1.5rem; font-style:italic; }
+
+    /* ── SKELETON LOADERS ───────────────────────── */
+    .skeleton { background: linear-gradient(90deg, var(--purple-mist) 25%, rgba(139,92,200,0.1) 50%, var(--purple-mist) 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; }
+    @keyframes shimmer { 0%{background-position:200% 0} 100%{background-position:-200% 0} }
+    .skeleton-card { border: 1px solid var(--border); overflow: hidden; }
+    .skeleton-img { aspect-ratio: 3/4; width: 100%; }
+    .skeleton-info { padding: 1.2rem; display: flex; flex-direction: column; gap: 0.6rem; }
+    .skeleton-line { height: 0.8rem; border-radius: 2px; }
+
+    /* ── RECENTLY VIEWED ────────────────────────── */
+    .recently-viewed { padding: 3rem 0; background: var(--white); border-top: 1px solid var(--border); }
+    .recently-viewed .section-header { margin-bottom: 1.5rem; }
+    .rv-track { display: flex; gap: 1rem; overflow-x: auto; padding-bottom: 0.5rem; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+    .rv-track::-webkit-scrollbar { height: 3px; }
+    .rv-track::-webkit-scrollbar-thumb { background: var(--purple-light); border-radius: 2px; }
+    .rv-item { flex: 0 0 160px; scroll-snap-align: start; cursor: pointer; }
+    .rv-item img { width: 160px; height: 200px; object-fit: cover; transition: transform 0.3s; }
+    .rv-item:hover img { transform: scale(1.03); }
+    .rv-item p { font-family: 'Cormorant Garamond', serif; font-size: 0.9rem; margin-top: 0.5rem; color: var(--black); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* ── PROMISE SECTION ────────────────────────── */
+    .promise-section { padding:6rem 0; background:var(--purple-deep); color:var(--white); }
+    .promise-grid { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:center; }
+    .promise-text .tag { color:var(--gold); margin-bottom:1rem; display:block; }
+    .promise-text h2 { font-size:clamp(2rem,3.5vw,3.5rem); margin-bottom:1.5rem; }
+    .promise-text p { font-size:0.9rem; color:rgba(255,255,255,0.75); line-height:1.9; margin-bottom:2rem; max-width:440px; }
+    .promise-items { display:flex; flex-direction:column; gap:1.5rem; margin-bottom:2.5rem; }
+    .promise-item { display:flex; align-items:flex-start; gap:1rem; }
+    .promise-icon { flex-shrink:0; width:36px; height:36px; background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; font-size:1rem; }
+    .promise-item-text h4 { font-family:'Jost',sans-serif; font-size:0.8rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; margin-bottom:0.3rem; }
+    .promise-item-text p { font-size:0.8rem; color:rgba(255,255,255,0.65); line-height:1.6; margin:0; }
+    .promise-image-grid { display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:0.8rem; height:480px; }
+    .promise-image-grid img { width:100%; height:100%; object-fit:cover; opacity:0.85; transition: opacity 0.3s; }
+    .promise-image-grid img:hover { opacity: 1; }
+    .promise-image-grid img:first-child { grid-row:1/-1; }
+
+    /* ── NEWSLETTER ─────────────────────────────── */
+    .newsletter { background:var(--purple-mist); padding:5rem 2rem; text-align:center; border-top:1px solid var(--border); }
+    .newsletter .tag { display:block; margin-bottom:0.8rem; }
+    .newsletter h2 { font-size:clamp(1.8rem,3vw,3rem); margin-bottom:0.8rem; }
+    .newsletter p { color:var(--text-muted); font-size:0.88rem; max-width:440px; margin:0 auto 2rem; line-height:1.7; }
+    .newsletter-form { display:flex; max-width:420px; margin:0 auto; }
+    .newsletter-form input { flex:1; font-family:'Jost',sans-serif; font-size:0.82rem; padding:0.9rem 1.2rem; border:1px solid var(--purple-light); background:var(--white); color:var(--black); outline:none; }
+    .newsletter-form input::placeholder { color:var(--text-muted); }
+    .newsletter-form button { background:var(--purple); color:var(--white); border:none; padding:0.9rem 1.6rem; font-family:'Jost',sans-serif; font-size:0.65rem; letter-spacing:0.2em; text-transform:uppercase; cursor:pointer; transition:background 0.3s; white-space:nowrap; }
+    .newsletter-form button:hover { background:var(--purple-deep); }
+
+    /* ── FOOTER ─────────────────────────────────── */
+    footer { background:var(--black); color:rgba(255,255,255,0.75); padding:4rem 0 2rem; }
+    .footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:3rem; margin-bottom:3rem; }
+    .footer-brand .logo { color:var(--white); font-size:1.3rem; margin-bottom:1rem; display:block; }
+    .footer-brand p { font-size:0.8rem; line-height:1.8; color:rgba(255,255,255,0.55); max-width:220px; }
+    .footer-socials { display:flex; gap:0.8rem; margin-top:1.5rem; }
+    .footer-socials a { width:36px; height:36px; border:1px solid rgba(255,255,255,0.15); border-radius:50%; display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,0.6); transition:all 0.25s; }
+    .footer-socials a:hover { border-color:var(--purple-light); color:var(--purple-light); background:rgba(139,92,200,0.15); }
+    .footer-socials a svg { width:15px; height:15px; }
+    .footer-col h4 { font-family:'Jost',sans-serif; font-size:0.65rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--white); margin-bottom:1.2rem; }
+    .footer-col ul { display:flex; flex-direction:column; gap:0.7rem; }
+    .footer-col ul a { font-size:0.8rem; color:rgba(255,255,255,0.55); transition:color 0.2s; }
+    .footer-col ul a:hover { color:var(--purple-light); }
+    .footer-bottom { border-top:1px solid rgba(255,255,255,0.08); padding-top:1.8rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; }
+    .footer-bottom p { font-size:0.72rem; color:rgba(255,255,255,0.4); letter-spacing:0.05em; }
+    .logo-img { height:42px; width:auto; object-fit:contain; display:block; }
+    .logo-img-footer { height:36px; width:auto; object-fit:contain; display:block; margin-bottom:1rem; filter:brightness(0) invert(1); }
+
+    /* ── CART SIDEBAR ───────────────────────────── */
+    .cart-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.45); z-index:1999; opacity:0; pointer-events:none; transition:opacity 0.3s; }
+    .cart-overlay.open { opacity:1; pointer-events:all; }
+    .cart-sidebar { position:fixed; top:0; right:0; width:400px; height:100%; background:var(--white); z-index:2000; display:flex; flex-direction:column; transform:translateX(100%); transition:transform 0.4s cubic-bezier(0.4,0,0.2,1); box-shadow:-8px 0 40px rgba(0,0,0,0.15); }
+    .cart-sidebar.open { transform:translateX(0); }
+    .cart-header { display:flex; align-items:center; justify-content:space-between; padding:1.5rem 1.8rem; border-bottom:1px solid var(--border); }
+    .cart-header h3 { font-family:'Cormorant Garamond',serif; font-size:1.5rem; }
+    .cart-close { background:none; border:none; font-size:1.4rem; cursor:pointer; color:var(--text-muted); transition:color 0.2s; }
+    .cart-close:hover { color:var(--black); }
+    .cart-items { flex:1; overflow-y:auto; padding:1.5rem 1.8rem; }
+    .cart-empty { text-align:center; padding:3rem 0; }
+    .cart-empty-icon { font-size:2.5rem; margin-bottom:0.8rem; }
+    .cart-empty p { color:var(--text-muted); font-style:italic; font-family:'Cormorant Garamond',serif; font-size:1.1rem; }
+    .cart-item { display:grid; grid-template-columns:72px 1fr; gap:1rem; align-items:start; padding:1rem 0; border-bottom:1px solid var(--border); }
+    .cart-item-img { width:72px; height:90px; object-fit:cover; background:var(--purple-mist); }
+    .cart-item-info h4 { font-family:'Cormorant Garamond',serif; font-size:1rem; margin-bottom:0.2rem; }
+    .cart-item-info .cat { font-size:0.68rem; color:var(--text-muted); margin-bottom:0.4rem; }
+    .cart-item-row { display:flex; align-items:center; justify-content:space-between; gap:0.5rem; }
+    .cart-item-price { font-weight:600; color:var(--purple); font-size:0.9rem; }
+    .qty-controls { display:flex; align-items:center; gap:0.4rem; }
+    .qty-btn { background:var(--purple-mist); border:1px solid var(--border); width:24px; height:24px; display:flex; align-items:center; justify-content:center; cursor:pointer; font-size:0.9rem; color:var(--purple); transition:all 0.2s; }
+    .qty-btn:hover { background:var(--purple); color:#fff; }
+    .qty-num { font-size:0.82rem; font-weight:500; min-width:16px; text-align:center; }
+    .cart-item-remove { background:none; border:none; cursor:pointer; color:var(--text-muted); font-size:0.72rem; transition:color 0.2s; }
+    .cart-item-remove:hover { color:#c0392b; }
+    /* Cart footer */
+    .cart-footer { padding:1.2rem 1.8rem 1.5rem; border-top:1px solid var(--border); background:var(--off-white); flex-shrink:0; }
+    /* Coupon */
+    .coupon-row { display:flex; gap:0.5rem; margin-bottom:1rem; }
+    .coupon-row input { flex:1; font-family:'Jost',sans-serif; font-size:0.78rem; padding:0.65rem 0.9rem; border:1px solid var(--border); background:var(--white); color:var(--black); outline:none; text-transform:uppercase; letter-spacing:0.08em; }
+    .coupon-row input::placeholder { text-transform:none; letter-spacing:normal; color:var(--text-muted); }
+    .coupon-row button { background:var(--purple); color:#fff; border:none; padding:0.65rem 1rem; font-family:'Jost',sans-serif; font-size:0.62rem; letter-spacing:0.15em; text-transform:uppercase; cursor:pointer; white-space:nowrap; transition:background 0.2s; }
+    .coupon-row button:hover { background:var(--purple-deep); }
+    /* Shipping */
+    .shipping-row { margin-bottom:0.8rem; }
+    .shipping-row label { font-size:0.68rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-muted); display:block; margin-bottom:0.4rem; }
+    .shipping-row select { width:100%; font-family:'Jost',sans-serif; font-size:0.78rem; padding:0.6rem 0.8rem; border:1px solid var(--border); background:var(--white); color:var(--black); outline:none; cursor:pointer; }
+    /* Breakdown */
+    .cart-breakdown { display:flex; flex-direction:column; gap:0.4rem; margin-bottom:1rem; }
+    .breakdown-row { display:flex; justify-content:space-between; align-items:center; font-size:0.8rem; color:var(--text-muted); }
+    .breakdown-row.total-row { border-top:1px solid var(--border); padding-top:0.6rem; margin-top:0.2rem; }
+    .breakdown-row.total-row span { font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase; }
+    .breakdown-row.total-row strong { font-family:'Cormorant Garamond',serif; font-size:1.4rem; color:var(--purple-deep); }
+    .breakdown-row .discount-val { color:#27ae60; }
+    .cart-actions { display:flex; flex-direction:column; gap:0.8rem; }
+    .cart-actions button,.cart-actions a { display:flex; align-items:center; justify-content:center; gap:0.5rem; text-align:center; font-family:'Jost',sans-serif; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; padding:1rem; cursor:pointer; border:none; }
+    .btn-checkout { background:var(--purple); color:var(--white); transition:background 0.3s; }
+    .btn-checkout:hover { background:var(--purple-deep); }
+    .btn-whatsapp-checkout { background:#25D366; color:var(--white); transition:background 0.3s; }
+    .btn-whatsapp-checkout:hover { background:#1ebe5d; }
+
+    /* ── MOBILE NAV ─────────────────────────────── */
+    .mobile-nav { position:fixed; top:0; left:0; width:80%; max-width:320px; height:100%; background:var(--white); z-index:3000; transform:translateX(-100%); transition:transform 0.4s cubic-bezier(0.4,0,0.2,1); padding:5rem 2rem 2rem; box-shadow:8px 0 40px rgba(0,0,0,0.15); overflow-y:auto; }
+    .mobile-nav.open { transform:translateX(0); }
+    .mobile-nav ul { display:flex; flex-direction:column; gap:1.5rem; }
+    .mobile-nav ul a { font-size:1.1rem; font-family:'Cormorant Garamond',serif; color:var(--black); letter-spacing:0.05em; transition:color 0.2s; }
+    .mobile-nav ul a:hover { color:var(--purple); }
+    .mobile-nav-close { position:absolute; top:1.5rem; right:1.5rem; background:none; border:none; font-size:1.5rem; cursor:pointer; color:var(--text-muted); }
+    .mobile-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.45); z-index:2999; opacity:0; pointer-events:none; transition:opacity 0.3s; }
+    .mobile-overlay.open { opacity:1; pointer-events:all; }
+    .mobile-nav-footer { margin-top:3rem; padding-top:2rem; border-top:1px solid var(--border); display:flex; gap:1rem; }
+    .mobile-nav-footer button { flex:1; background:var(--purple-mist); border:1px solid var(--border); padding:0.7rem; font-family:'Jost',sans-serif; font-size:0.65rem; letter-spacing:0.1em; text-transform:uppercase; cursor:pointer; color:var(--purple); transition:all 0.2s; }
+    .mobile-nav-footer button:hover { background:var(--purple); color:#fff; }
+
+    /* ── MOBILE BOTTOM NAV ──────────────────────── */
+    .mobile-bottom-nav { display:none; position:fixed; bottom:0; left:0; right:0; z-index:999; background:var(--white); border-top:1px solid var(--border); padding:0.5rem 0 calc(0.5rem + env(safe-area-inset-bottom)); box-shadow:0 -4px 20px rgba(91,45,142,0.1); }
+    .mobile-bottom-nav ul { display:flex; justify-content:space-around; align-items:center; }
+    .mobile-bottom-nav li button { display:flex; flex-direction:column; align-items:center; gap:0.2rem; background:none; border:none; cursor:pointer; font-family:'Jost',sans-serif; font-size:0.58rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-muted); padding:0.4rem 0.8rem; transition:color 0.2s; }
+    .mobile-bottom-nav li button:hover,.mobile-bottom-nav li button.active { color:var(--purple); }
+    .mobile-bottom-nav .bn-icon { font-size:1.2rem; position:relative; }
+    .mobile-bottom-nav .bn-badge { position:absolute; top:-5px; right:-8px; background:var(--purple); color:#fff; font-size:0.5rem; width:14px; height:14px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:600; }
+
+    /* ── BACK TO TOP ────────────────────────────── */
+    .back-to-top { position:fixed; bottom:5.5rem; right:1.5rem; z-index:900; width:42px; height:42px; background:var(--purple); color:#fff; border:none; cursor:pointer; display:flex; align-items:center; justify-content:center; font-size:1.1rem; opacity:0; transform:translateY(20px); transition:opacity 0.3s, transform 0.3s, background 0.2s; pointer-events:none; box-shadow:var(--shadow-md); }
+    .back-to-top.visible { opacity:1; transform:translateY(0); pointer-events:all; }
+    .back-to-top:hover { background:var(--purple-deep); }
+
+    /* ── FLOATING WHATSAPP ──────────────────────── */
+    .wa-float { position:fixed; bottom:1.5rem; right:1.5rem; z-index:900; width:52px; height:52px; background:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 20px rgba(37,211,102,0.4); transition:transform 0.2s, box-shadow 0.2s; }
+    .wa-float:hover { transform:scale(1.08); box-shadow:0 6px 28px rgba(37,211,102,0.5); }
+    .wa-float svg { width:26px; height:26px; fill:#fff; }
+
+    /* ── SEARCH OVERLAY ─────────────────────────── */
+    .search-overlay { position:fixed; inset:0; background:rgba(13,13,13,0.88); z-index:6000; display:flex; flex-direction:column; align-items:center; padding-top:15vh; opacity:0; pointer-events:none; transition:opacity 0.3s; backdrop-filter:blur(6px); }
+    .search-overlay.open { opacity:1; pointer-events:all; }
+    .search-close-btn { position:absolute; top:1.5rem; right:1.5rem; background:none; border:none; color:#fff; font-size:1.6rem; cursor:pointer; opacity:0.7; transition:opacity 0.2s; }
+    .search-close-btn:hover { opacity:1; }
+    .search-box { width:100%; max-width:600px; padding:0 2rem; }
+    .search-box label { font-family:'Cormorant Garamond',serif; font-style:italic; font-size:0.9rem; color:rgba(255,255,255,0.5); letter-spacing:0.15em; display:block; margin-bottom:0.8rem; }
+    .search-box input { width:100%; background:transparent; border:none; border-bottom:1px solid rgba(255,255,255,0.3); color:#fff; font-family:'Cormorant Garamond',serif; font-size:clamp(1.8rem,5vw,3rem); font-style:italic; padding:0.5rem 0; outline:none; transition:border-color 0.2s; }
+    .search-box input:focus { border-bottom-color:#fff; }
+    .search-box input::placeholder { color:rgba(255,255,255,0.25); }
+    .search-results-count { font-family:'Jost',sans-serif; font-size:0.7rem; letter-spacing:0.15em; text-transform:uppercase; color:rgba(255,255,255,0.4); margin-top:1rem; }
+    .search-hints { display:flex; gap:0.5rem; flex-wrap:wrap; margin-top:1.5rem; }
+    .search-hint-tag { font-family:'Jost',sans-serif; font-size:0.62rem; letter-spacing:0.12em; text-transform:uppercase; padding:0.35rem 0.8rem; border:1px solid rgba(255,255,255,0.2); color:rgba(255,255,255,0.5); cursor:pointer; transition:all 0.2s; background:none; }
+    .search-hint-tag:hover { border-color:var(--gold); color:var(--gold); }
+
+    /* ── QUICK VIEW MODAL ───────────────────────── */
+    .quick-view-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.65); z-index:5000; display:flex; align-items:center; justify-content:center; padding:1rem; opacity:0; pointer-events:none; transition:opacity 0.3s; }
+    .quick-view-overlay.open { opacity:1; pointer-events:all; }
+    .quick-view-box { background:var(--white); max-width:860px; width:100%; max-height:90vh; overflow-y:auto; display:grid; grid-template-columns:1fr 1fr; position:relative; animation:slideUp 0.35s ease; }
+    .qv-image { background:var(--purple-mist); position:relative; overflow:hidden; }
+    .qv-image img { width:100%; height:100%; object-fit:cover; min-height:400px; }
+    .qv-image .product-badge { top:1rem; left:1rem; }
+    .qv-body { padding:2.5rem; display:flex; flex-direction:column; overflow-y:auto; }
+    .qv-cat { font-size:0.62rem; letter-spacing:0.25em; text-transform:uppercase; color:var(--purple-light); margin-bottom:0.5rem; }
+    .qv-name { font-family:'Cormorant Garamond',serif; font-size:2rem; color:var(--black); margin-bottom:0.5rem; line-height:1.2; }
+    .qv-price { font-family:'Jost',sans-serif; font-size:1.3rem; font-weight:600; color:var(--purple); margin-bottom:1rem; }
+    .qv-desc { font-size:0.85rem; color:var(--text-muted); line-height:1.8; margin-bottom:1.5rem; }
+    .qv-sizes { margin-bottom:1.5rem; }
+    .qv-sizes label { font-size:0.65rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--text-muted); display:block; margin-bottom:0.6rem; }
+    .qv-size-options { display:flex; gap:0.5rem; flex-wrap:wrap; }
+    .qv-size-opt { padding:0.45rem 0.9rem; border:1px solid var(--border); font-family:'Jost',sans-serif; font-size:0.72rem; cursor:pointer; transition:all 0.2s; background:transparent; color:var(--black); }
+    .qv-size-opt:hover,.qv-size-opt.active { border-color:var(--purple); background:var(--purple); color:#fff; }
+    .qv-actions { display:flex; flex-direction:column; gap:0.8rem; margin-top:auto; }
+    .qv-actions button,.qv-actions a { display:flex; align-items:center; justify-content:center; gap:0.5rem; text-align:center; font-family:'Jost',sans-serif; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; padding:1rem; cursor:pointer; border:none; transition:all 0.2s; }
+    .qv-close { position:absolute; top:1rem; right:1rem; background:rgba(0,0,0,0.15); border:none; width:32px; height:32px; border-radius:50%; cursor:pointer; color:#fff; font-size:1rem; display:flex; align-items:center; justify-content:center; z-index:10; transition:background 0.2s; }
+    .qv-close:hover { background:rgba(0,0,0,0.4); }
+
+    /* ── TOAST NOTIFICATIONS ────────────────────── */
+    .toast-container { position:fixed; top:1.5rem; right:1.5rem; z-index:9999; display:flex; flex-direction:column; gap:0.5rem; pointer-events:none; }
+    .toast { background:var(--white); border-left:3px solid var(--purple); padding:0.9rem 1.1rem 0.9rem 1.1rem; box-shadow:var(--shadow-lg); min-width:240px; max-width:300px; display:flex; align-items:flex-start; gap:0.6rem; pointer-events:all; animation:toastIn 0.35s cubic-bezier(0.4,0,0.2,1); font-family:'Jost',sans-serif; font-size:0.82rem; color:var(--black); }
+    .toast.success { border-left-color:#27ae60; }
+    .toast.error { border-left-color:#e74c3c; }
+    .toast.warning { border-left-color:var(--gold); }
+    .toast-icon { flex-shrink:0; font-size:1rem; }
+    .toast-msg { flex:1; line-height:1.5; }
+    .toast-dismiss { background:none; border:none; cursor:pointer; color:var(--text-muted); font-size:1rem; padding:0; transition:color 0.2s; flex-shrink:0; }
+    .toast-dismiss:hover { color:var(--black); }
+    @keyframes toastIn { from{transform:translateX(110%);opacity:0} to{transform:translateX(0);opacity:1} }
+    @keyframes toastOut { from{opacity:1;transform:translateX(0)} to{opacity:0;transform:translateX(110%)} }
+    .toast.hiding { animation:toastOut 0.3s ease forwards; }
+
+    /* ── LOADER / SPINNER ───────────────────────── */
+    .products-loading { grid-column:1/-1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:4rem; gap:1rem; color:var(--text-muted); }
+    .spinner { width:36px; height:36px; border:2px solid var(--border); border-top-color:var(--purple); border-radius:50%; animation:spin 0.8s linear infinite; }
+    @keyframes spin { to { transform:rotate(360deg); } }
+
+    /* ── INFO MODAL ─────────────────────────────── */
+    .info-modal { position:fixed; top:0; right:0; width:420px; max-width:100%; height:100%; background:var(--white); z-index:2000; display:flex; flex-direction:column; transform:translateX(100%); transition:transform 0.4s cubic-bezier(0.4,0,0.2,1); box-shadow:-8px 0 40px rgba(0,0,0,0.15); }
+    .info-modal.open { transform:translateX(0); }
+    .info-modal-header { display:flex; align-items:center; justify-content:space-between; padding:1.5rem 1.8rem; border-bottom:1px solid var(--border); }
+    .info-modal-header h3 { font-family:'Cormorant Garamond',serif; font-size:1.5rem; }
+    .info-modal-body { flex:1; overflow-y:auto; padding:2rem 1.8rem; font-size:0.88rem; line-height:1.85; color:var(--text-muted); }
+    .info-modal-body h4 { font-family:'Jost',sans-serif; font-size:0.7rem; letter-spacing:0.18em; text-transform:uppercase; color:var(--purple); margin:1.5rem 0 0.5rem; }
+    .info-modal-body h4:first-child { margin-top:0; }
+
+    /* ── POST-PAYMENT MODAL ─────────────────────── */
+    .modal-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.6); z-index:4000; opacity:0; pointer-events:none; transition:opacity 0.3s; display:flex; align-items:center; justify-content:center; padding:1rem; }
+    .modal-overlay.open { opacity:1; pointer-events:all; }
+    .modal-box { background:var(--white); max-width:480px; width:100%; padding:2.5rem; position:relative; animation:slideUp 0.35s ease; max-height:90vh; overflow-y:auto; }
+    @keyframes slideUp { from{transform:translateY(30px);opacity:0} to{transform:translateY(0);opacity:1} }
+    .modal-box h3 { font-family:'Cormorant Garamond',serif; font-size:1.8rem; margin-bottom:0.5rem; color:var(--purple-deep); }
+    .modal-box p { font-size:0.85rem; color:var(--text-muted); line-height:1.7; margin-bottom:1.5rem; }
+    .modal-close { position:absolute; top:1rem; right:1.2rem; background:none; border:none; font-size:1.4rem; cursor:pointer; color:var(--text-muted); }
+    .delivery-options { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.5rem; }
+    .delivery-option { border:2px solid var(--border); padding:1.5rem 1rem; text-align:center; cursor:pointer; transition:all 0.2s; }
+    .delivery-option:hover, .delivery-option.selected { border-color:var(--purple); background:var(--purple-mist); }
+    .delivery-option .icon { font-size:1.8rem; margin-bottom:0.5rem; }
+    .delivery-option h4 { font-family:'Jost',sans-serif; font-size:0.75rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--black); }
+    .delivery-form { display:flex; flex-direction:column; gap:0.9rem; }
+    .delivery-form input, .delivery-form textarea { font-family:'Jost',sans-serif; font-size:0.85rem; padding:0.85rem 1rem; border:1px solid var(--purple-light); background:var(--white); color:var(--black); outline:none; width:100%; }
+    .delivery-form input::placeholder, .delivery-form textarea::placeholder { color:var(--text-muted); }
+    .delivery-form textarea { resize:vertical; min-height:80px; }
+    .pickup-msg { background:var(--purple-mist); border:1px solid var(--border); padding:1.5rem; text-align:center; margin-bottom:1.5rem; }
+    .pickup-msg p { font-style:italic; font-family:'Cormorant Garamond',serif; font-size:1.1rem; color:var(--purple-deep); margin-bottom:1rem; }
+    .modal-step { display:none; }
+    .modal-step.active { display:block; }
+    .success-check { font-size:3rem; text-align:center; margin-bottom:1rem; }
+
+    /* ── SCROLL REVEAL ──────────────────────────── */
+    .reveal { opacity:0; transform:translateY(24px); transition:opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.revealed { opacity:1; transform:translateY(0); }
+    .reveal-delay-1 { transition-delay:0.1s; }
+    .reveal-delay-2 { transition-delay:0.2s; }
+    .reveal-delay-3 { transition-delay:0.3s; }
+
+    /* ── RESPONSIVE ─────────────────────────────── */
+    @media(max-width:1024px) { .mood-grid{grid-template-columns:repeat(2,1fr)} .footer-grid{grid-template-columns:1fr 1fr;gap:2rem} .promise-grid{gap:3rem} .quick-view-box{grid-template-columns:1fr;max-width:480px} .qv-image img{min-height:300px} }
+    @media(max-width:768px) {
+      .nav-links{display:none} .hamburger{display:flex}
+      .hero{grid-template-columns:1fr} .hero-image{height:55vw;min-height:300px} .hero-text{padding:3.5rem 2rem}
+      .mood-grid{grid-template-columns:1fr 1fr;gap:0.8rem}
+      .promise-grid{grid-template-columns:1fr} .promise-image-grid{height:300px}
+      .cart-sidebar{width:100%}
+      .footer-grid{grid-template-columns:1fr;gap:2rem} .footer-bottom{flex-direction:column;text-align:center}
+      .mobile-bottom-nav{display:block}
+      .back-to-top{bottom:4.5rem;right:1rem}
+      .wa-float{bottom:4.5rem;right:1rem;width:46px;height:46px}
+      .toast-container{top:1rem;right:1rem;left:1rem} .toast{max-width:100%}
+    }
+    @media(max-width:480px) {
+      .hero-btns{flex-direction:column}
+      .mood-grid{grid-template-columns:1fr}
+      .newsletter-form{flex-direction:column} .newsletter-form input,.newsletter-form button{width:100%}
+      .products-controls{flex-direction:column;align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR — dynamically updated from settings -->
+  <div class="announcement" id="announcementBar">✦ Free delivery on orders over ₦70,000 &nbsp;·&nbsp; New arrivals every week ✦</div>
+
+  <!-- NAVBAR ═══════════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <!-- EDIT: Brand name in navbar -->
+        <span class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'})" id="navLogo">Teema<span>'s</span> Collections</span>
+
+        <!--
+          EDIT_CATEGORIES: Update nav links to match your categories.
+          The text after filterProducts('...') must EXACTLY match the category names
+          in your Google Sheet (case-sensitive).
+        -->
+        <ul class="nav-links">
+          <li><a href="javascript:void(0)" onclick="filterProducts('all');scrollToSection('products')">All Pieces</a></li>
+          <li><a href="javascript:void(0)" onclick="filterProducts('Dresses');scrollToSection('products')">Dresses</a></li>
+          <li><a href="javascript:void(0)" onclick="filterProducts('Tops');scrollToSection('products')">Tops</a></li>
+          <li><a href="javascript:void(0)" onclick="filterProducts('Skirts');scrollToSection('products')">Skirts</a></li>
+          <li><a href="javascript:void(0)" onclick="filterProducts('Trousers');scrollToSection('products')">Trousers</a></li>
+          <li><a href="javascript:void(0)" onclick="scrollToSection('mood-sector')">Collections</a></li>
+          <li><a href="javascript:void(0)" onclick="scrollToSection('about')">Our Story</a></li>
+          <li><a href="javascript:void(0)" onclick="scrollToSection('contact')">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+          <!-- Search -->
+          <button onclick="openSearch()" aria-label="Search" title="Search">🔍</button>
+          <!-- Wishlist -->
+          <button onclick="openWishlistPanel()" class="cart-btn" aria-label="Wishlist" title="Wishlist">
+            ♡<span class="wishlist-count" id="wishlistCount" style="display:none">0</span>
+          </button>
+          <!-- Dark mode toggle -->
+          <button onclick="toggleDarkMode()" id="darkToggleBtn" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+          <!-- Cart -->
+          <button onclick="openCart()" class="cart-btn" aria-label="Cart" title="Cart">
+            🛍️ <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV DRAWER ═══════════════════════════════════════════ -->
+  <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileNav()"></div>
+  <div class="mobile-nav" id="mobileNav" role="dialog" aria-label="Navigation menu">
+    <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close menu">✕</button>
+    <!-- EDIT_CATEGORIES: Keep matching desktop nav -->
+    <ul>
+      <li><a href="javascript:void(0)" onclick="filterProducts('all');scrollToSection('products');closeMobileNav()">All Pieces</a></li>
+      <li><a href="javascript:void(0)" onclick="filterProducts('Dresses');scrollToSection('products');closeMobileNav()">Dresses</a></li>
+      <li><a href="javascript:void(0)" onclick="filterProducts('Tops');scrollToSection('products');closeMobileNav()">Tops</a></li>
+      <li><a href="javascript:void(0)" onclick="filterProducts('Skirts');scrollToSection('products');closeMobileNav()">Skirts</a></li>
+      <li><a href="javascript:void(0)" onclick="filterProducts('Trousers');scrollToSection('products');closeMobileNav()">Trousers</a></li>
+      <li><a href="javascript:void(0)" onclick="scrollToSection('mood-sector');closeMobileNav()">Collections</a></li>
+      <li><a href="javascript:void(0)" onclick="scrollToSection('about');closeMobileNav()">Our Story</a></li>
+      <li><a href="javascript:void(0)" onclick="scrollToSection('contact');closeMobileNav()">Contact</a></li>
+    </ul>
+    <div class="mobile-nav-footer">
+      <button onclick="toggleDarkMode();closeMobileNav()" id="mobileThemeBtn">🌙 Dark Mode</button>
+      <button onclick="openSearch();closeMobileNav()">🔍 Search</button>
+    </div>
+  </div>
+
+  <!-- HERO ═════════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-text">
+      <!-- EDIT: Change this small label text -->
+      <span class="tag">✦ Established Heritage · Nigeria</span>
+      <!-- EDIT: Main headline -->
+      <h1>Welcome<br><em>My Queens.</em></h1>
+      <!-- EDIT: Sub-headline -->
+      <p>Luxury is defined by the fit, not the price. Discover curated feminine fashion — classy, elegant and effortlessly affordable.</p>
+      <!-- EDIT: Button labels -->
+      <div class="hero-btns">
+        <button onclick="scrollToSection('products')" class="btn-primary">Shop The Collection</button>
+        <button onclick="scrollToSection('mood-sector')" class="btn-outline">Explore Moods</button>
+      </div>
+      <div class="scroll-hint">Scroll to explore</div>
+    </div>
+    <div class="hero-image">
+      <!--
+        CHANGE IMAGE HERE — Hero banner image (right side of the homepage)
+        Replace the URL with a direct link to your photo.
+      -->
+      <img
+        src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.43.jpeg"
+        alt="Teema's Collections Luxury Fashion Nigeria"
+        loading="eager"
+      />
+      <!-- EDIT: Badge text on the hero image -->
+      <div class="hero-badge">
+        <p>Our Promise</p>
+        <strong>"Uncompromised Standards. Unbeatable Prices."</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE BAR ══════════════════════════════════════════════════ -->
+  <!-- EDIT: Change the words in the scrolling ticker bar -->
+  <div class="marquee-bar" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Teema's Collections</span><span>Feminine Luxury Thrift</span><span>Nigeria's Finest</span>
+      <span>Hey My Queens</span><span>Classy · Elegant · Affordable</span><span>New Arrivals Weekly</span>
+      <span>Teema's Collections</span><span>Feminine Luxury Thrift</span><span>Nigeria's Finest</span>
+      <span>Hey My Queens</span><span>Classy · Elegant · Affordable</span><span>New Arrivals Weekly</span>
+    </div>
+  </div>
+
+  <!-- QUOTE STRIP ══════════════════════════════════════════════════ -->
+  <!-- EDIT: Change the quote text -->
+  <div class="quote-strip reveal">
+    <blockquote>"Uncompromised Standards. Unbeatable Prices."</blockquote>
+    <cite>— Teema's Collections</cite>
+  </div>
+
+  <!-- MOOD / COLLECTIONS ═══════════════════════════════════════════
+       EDIT_MOOD_CARD: For each card below you can change:
+       1. The image (find CHANGE IMAGE HERE comment)
+       2. The collection label and name
+       3. The description paragraph
+       4. The filter category in onclick
+  ════════════════════════════════════════════════════════════════ -->
+  <section class="mood-section" id="mood-sector">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">The Curation</span>
+        <!-- EDIT: Section title -->
+        <h2>Shop By Your Mood</h2>
+      </div>
+      <div class="mood-grid reveal reveal-delay-1">
+
+        <!-- EDIT_MOOD_CARD 1 -->
+        <div class="mood-card">
+          <!-- CHANGE IMAGE HERE — Mood Card 1 -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(3).jpeg" alt="Dresses Collection" loading="lazy" />
+          <div class="mood-card-overlay">
+            <span class="tag">Collection 01</span>
+            <h3>Teema's Escape</h3>
+            <p>For the wanderer and the dreamer. Lightweight luxury for slow mornings.</p>
+            <button class="mood-link" onclick="filterProducts('Dresses');scrollToSection('products')">View Collection →</button>
+          </div>
+        </div>
+
+        <!-- EDIT_MOOD_CARD 2 -->
+        <div class="mood-card">
+          <!-- CHANGE IMAGE HERE — Mood Card 2 -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(2).jpeg" alt="Tops Collection" loading="lazy" />
+          <div class="mood-card-overlay">
+            <span class="tag">Collection 02</span>
+            <h3>Soft Moments</h3>
+            <p>Delicate silhouettes for the queen who moves through life with grace.</p>
+            <button class="mood-link" onclick="filterProducts('Tops');scrollToSection('products')">Explore →</button>
+          </div>
+        </div>
+
+        <!-- EDIT_MOOD_CARD 3 -->
+        <div class="mood-card">
+          <!-- CHANGE IMAGE HERE — Mood Card 3 -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(4).jpeg" alt="Skirts Collection" loading="lazy" />
+          <div class="mood-card-overlay">
+            <span class="tag">Collection 03</span>
+            <h3>After Dark</h3>
+            <p>Regal presence. Where confidence meets the craftsmanship of the night.</p>
+            <button class="mood-link" onclick="filterProducts('Skirts');scrollToSection('products')">Shop The Evening →</button>
+          </div>
+        </div>
+
+        <!-- EDIT_MOOD_CARD 4 -->
+        <div class="mood-card">
+          <!-- CHANGE IMAGE HERE — Mood Card 4 -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44.jpeg" alt="Trousers Collection" loading="lazy" />
+          <div class="mood-card-overlay">
+            <span class="tag">Collection 04</span>
+            <h3>Office Edition</h3>
+            <p>Boss energy in every piece. Dress the part, own the room.</p>
+            <button class="mood-link" onclick="filterProducts('Trousers');scrollToSection('products')">View →</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION ═════════════════════════════════════════════ -->
+  <section class="products-section" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="tag">Featured Sector</span>
+        <!-- EDIT: Products section heading -->
+        <h2>The Teema's Signature Selection</h2>
+      </div>
+      <div class="products-controls">
+        <!-- Filter buttons built automatically from CSV categories -->
+        <div class="filters" id="filterButtons"></div>
+        <select class="sort-select" id="sortSelect" onchange="sortProducts(this.value)">
+          <option value="default">Sort: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="name-asc">Name: A – Z</option>
+          <option value="available">Available First</option>
+        </select>
+      </div>
+      <!-- Products grid — populated from CSV or admin -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Skeleton loaders shown while loading -->
+        <div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-info"><div class="skeleton skeleton-line" style="width:60%"></div><div class="skeleton skeleton-line" style="width:40%"></div><div class="skeleton skeleton-line" style="width:75%"></div></div></div>
+        <div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-info"><div class="skeleton skeleton-line" style="width:55%"></div><div class="skeleton skeleton-line" style="width:35%"></div><div class="skeleton skeleton-line" style="width:80%"></div></div></div>
+        <div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-info"><div class="skeleton skeleton-line" style="width:65%"></div><div class="skeleton skeleton-line" style="width:45%"></div><div class="skeleton skeleton-line" style="width:70%"></div></div></div>
+        <div class="skeleton-card"><div class="skeleton skeleton-img"></div><div class="skeleton-info"><div class="skeleton skeleton-line" style="width:50%"></div><div class="skeleton skeleton-line" style="width:40%"></div><div class="skeleton skeleton-line" style="width:85%"></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENTLY VIEWED ═══════════════════════════════════════════════ -->
+  <section class="recently-viewed" id="recentlyViewedSection" style="display:none">
+    <div class="container">
+      <div class="section-header" style="text-align:left;margin-bottom:1.2rem">
+        <span class="tag" style="display:block;margin-bottom:0.3rem">Your Journey</span>
+        <h2 style="font-size:1.8rem">Recently Viewed</h2>
+      </div>
+      <div class="rv-track" id="rvTrack"></div>
+    </div>
+  </section>
+
+  <!-- OUR PROMISE / ABOUT ══════════════════════════════════════════ -->
+  <section class="promise-section" id="about">
+    <div class="container">
+      <div class="promise-grid">
+        <div class="promise-text reveal">
+          <!-- EDIT: Section tag label -->
+          <span class="tag">The Teema's Promise</span>
+          <!-- EDIT: Heading -->
+          <h2>Quality in Every Piece</h2>
+          <!-- EDIT: Description paragraph -->
+          <p>We source the finest thrift and ready-made pieces from UK🇬🇧/US🇺🇸. Every item in our collection is vetted for quality, trend, and ultimate comfort — because our queens deserve nothing less.</p>
+          <div class="promise-items">
+            <!-- EDIT: Change icon (emoji), title and description for each promise item -->
+            <div class="promise-item">
+              <div class="promise-icon">👑</div>
+              <div class="promise-item-text">
+                <h4>100% Authentic</h4>
+                <p>Handpicked for the fashion-forward Nigerian queen.</p>
+              </div>
+            </div>
+            <div class="promise-item">
+              <div class="promise-icon">💜</div>
+              <div class="promise-item-text">
+                <h4>Feminine Luxury</h4>
+                <p>Every piece curated with elegance and class in mind.</p>
+              </div>
+            </div>
+            <div class="promise-item">
+              <div class="promise-icon">💎</div>
+              <div class="promise-item-text">
+                <h4>Affordable Excellence</h4>
+                <p>Luxury is a feeling, not a price tag. We make it accessible.</p>
+              </div>
+            </div>
+          </div>
+          <!-- EDIT: Update WhatsApp link (replace number after wa.me/) -->
+          <a href="#" id="promiseWABtn" target="_blank" rel="noopener"
+             class="btn-outline"
+             style="border-color:rgba(255,255,255,0.3);color:#fff;display:inline-flex;align-items:center;gap:0.5rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat With Us on WhatsApp
+          </a>
+        </div>
+
+        <div class="promise-image-grid reveal reveal-delay-1">
+          <!-- CHANGE IMAGE HERE — Our Promise section, Image 1 (tall left image) -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(1).jpeg" alt="Teema's Collections" loading="lazy" />
+          <!-- CHANGE IMAGE HERE — Our Promise section, Image 2 (top right) -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(2).jpeg" alt="Teema's Collections Style" loading="lazy" />
+          <!-- CHANGE IMAGE HERE — Our Promise section, Image 3 (bottom right) -->
+          <img src="https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(4).jpeg" alt="Teema's Collections Elegance" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER ════════════════════════════════════════════════════ -->
+  <!-- EDIT: Change heading and sub-text -->
+  <section class="newsletter reveal" id="contact">
+    <span class="tag">Stay In The Loop</span>
+    <h2>Hey My Queens 👑</h2>
+    <p>Join our royal list — be the first to know about new arrivals, exclusive drops and special offers.</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address" id="newsletterEmail" />
+      <button onclick="subscribeNewsletter()">Join The List</button>
+    </div>
+  </section>
+
+  <!-- FOOTER ════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <!-- EDIT: Footer brand name -->
+          <span class="logo" id="footerLogo">Teema<span style="color:var(--gold)">'s</span> Collections</span>
+          <!-- EDIT: Footer tagline -->
+          <p>Nigeria's Feminine Luxury Thrift brand. Curating the best of classy, elegant and affordable fashion for our queens.</p>
+
+          <div class="footer-socials">
+            <!-- EDIT: Replace 2348039567566 with your WhatsApp number -->
+            <a href="https://wa.me/2348039567566" id="footerWA" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+
+            <!--
+              EDIT_INSTAGRAM: Replace TEEMAS_COLLECTIONS_NG with your Instagram username
+            -->
+            <a href="https://www.instagram.com/TEEMAS_COLLECTIONS_NG" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+
+            <!--
+              EDIT_TIKTOK: Replace @TEEMASCOLLECTIONS1 with your TikTok username
+            -->
+            <a href="https://www.tiktok.com/@TEEMASCOLLECTIONS1" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- EDIT_CATEGORIES: Keep footer categories matching your main categories -->
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <ul>
+            <li><a href="javascript:void(0)" onclick="filterProducts('all');scrollToSection('products')">All Pieces</a></li>
+            <li><a href="javascript:void(0)" onclick="filterProducts('Dresses');scrollToSection('products')">Dresses</a></li>
+            <li><a href="javascript:void(0)" onclick="filterProducts('Tops');scrollToSection('products')">Tops</a></li>
+            <li><a href="javascript:void(0)" onclick="filterProducts('Skirts');scrollToSection('products')">Skirts</a></li>
+            <li><a href="javascript:void(0)" onclick="filterProducts('Trousers');scrollToSection('products')">Trousers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="javascript:void(0)" onclick="scrollToSection('mood-sector')">Collections</a></li>
+            <li><a href="javascript:void(0)" onclick="scrollToSection('about')">Our Story</a></li>
+            <li><a href="javascript:void(0)" onclick="scrollToSection('contact')">Newsletter</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#" id="footerWALink" target="_blank" rel="noopener">WhatsApp Us</a></li>
+            <li><a href="javascript:void(0)" onclick="openInfoModal('shipping')">Shipping Info</a></li>
+            <li><a href="javascript:void(0)" onclick="openInfoModal('returns')">Returns Policy</a></li>
+            <li><a href="javascript:void(0)" onclick="openInfoModal('sustainability')">Sustainability</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <!-- EDIT: Copyright text -->
+        <p>© 2026 Teema's Collections. All Rights Reserved. · Nigeria</p>
+        <p style="color:rgba(255,255,255,0.25);">Hey My Queens 👑</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       OVERLAYS, MODALS & FLOATING ELEMENTS
+  ════════════════════════════════════════════════════════════════ -->
+
+  <!-- INFO MODAL (Shipping / Returns / Sustainability) -->
+  <div class="cart-overlay" id="infoOverlay" onclick="closeInfoModal()"></div>
+  <div class="info-modal" id="infoModal" role="dialog">
+    <div class="info-modal-header">
+      <h3 id="infoModalTitle">Info</h3>
+      <button onclick="closeInfoModal()" class="cart-close" aria-label="Close">✕</button>
+    </div>
+    <div class="info-modal-body" id="infoModalBody"></div>
+  </div>
+
+  <!-- CART SIDEBAR ═════════════════════════════════════════════════ -->
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+  <aside class="cart-sidebar" id="cartSidebar" role="dialog" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button class="cart-close" onclick="closeCart()" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <div class="cart-empty-icon">🛍️</div>
+        <p>Your cart is empty, my queen 💜</p>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <!-- Coupon code -->
+      <div class="coupon-row">
+        <input type="text" id="couponInput" placeholder="Discount code..." maxlength="20" />
+        <button onclick="applyCoupon()">Apply</button>
+      </div>
+      <!-- Shipping selector -->
+      <div class="shipping-row">
+        <label>Shipping Zone</label>
+        <select id="shippingZone" onchange="updateCartTotals()">
+          <option value="">— Select your state —</option>
+          <option value="kaduna">Kaduna State</option>
+          <option value="other">Other States</option>
+        </select>
+      </div>
+      <!-- Breakdown -->
+      <div class="cart-breakdown">
+        <div class="breakdown-row"><span>Subtotal</span><span id="cartSubtotal">₦0</span></div>
+        <div class="breakdown-row" id="discountRow" style="display:none"><span>Discount <span id="couponLabel"></span></span><span class="discount-val" id="cartDiscount">-₦0</span></div>
+        <div class="breakdown-row"><span>Shipping</span><span id="cartShippingDisplay">—</span></div>
+        <div class="breakdown-row total-row"><span>Total</span><strong id="cartTotal">₦0</strong></div>
+      </div>
+      <div class="cart-actions">
+        <button class="btn-checkout" onclick="initiateCheckout()">
+          💳 Checkout with Paystack
+        </button>
+        <a class="btn-whatsapp-checkout" id="waCheckoutBtn" href="#" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order via WhatsApp
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- QUICK VIEW MODAL ═════════════════════════════════════════════ -->
+  <div class="quick-view-overlay" id="quickViewOverlay" onclick="handleQVOverlayClick(event)">
+    <div class="quick-view-box" id="quickViewBox">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+
+  <!-- POST-PAYMENT DELIVERY/PICKUP MODAL ══════════════════════════ -->
+  <div class="modal-overlay" id="postPaymentOverlay">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closePostPayment()" aria-label="Close">✕</button>
+
+      <!-- Step 1: Choose Delivery or Pickup -->
+      <div class="modal-step active" id="stepChoose">
+        <h3>Almost There, My Queen! 👑</h3>
+        <p>Payment received. How would you like to receive your items?</p>
+        <div class="delivery-options">
+          <div class="delivery-option" id="optDelivery" onclick="selectDeliveryOption('delivery')">
+            <div class="icon">🚚</div>
+            <h4>Delivery</h4>
+          </div>
+          <div class="delivery-option" id="optPickup" onclick="selectDeliveryOption('pickup')">
+            <div class="icon">🏪</div>
+            <h4>Pickup</h4>
+          </div>
+        </div>
+        <button class="btn-primary" style="width:100%" onclick="proceedFromChoose()">Continue →</button>
+      </div>
+
+      <!-- Step 2a: Delivery Form -->
+      <div class="modal-step" id="stepDelivery">
+        <h3>Delivery Details 🚚</h3>
+        <p>Fill in your delivery information and we'll get your order to you, my queen.</p>
+        <div class="delivery-form">
+          <input type="text" id="deliveryName" placeholder="Full Name" />
+          <input type="tel" id="deliveryPhone" placeholder="Phone Number" />
+          <textarea id="deliveryAddress" placeholder="Delivery Address / Park / Landmark"></textarea>
+          <input type="date" id="deliveryDate" />
+          <button class="btn-primary" style="width:100%;border:none" onclick="submitDelivery()">Confirm Delivery →</button>
+        </div>
+      </div>
+
+      <!-- Step 2b: Pickup -->
+      <div class="modal-step" id="stepPickup">
+        <h3>Pickup Details 🏪</h3>
+        <div class="pickup-msg">
+          <p>"Let us know when you'd be coming, my queen 💜"</p>
+        </div>
+        <a id="pickupWABtn" href="#" target="_blank" rel="noopener"
+           class="btn-primary" style="display:flex;align-items:center;justify-content:center;gap:0.5rem;width:100%;text-decoration:none;">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Message Us via WhatsApp
+        </a>
+      </div>
+
+      <!-- Step 3: Success -->
+      <div class="modal-step" id="stepSuccess">
+        <div class="success-check">💜</div>
+        <h3 style="text-align:center">Order Confirmed!</h3>
+        <p style="text-align:center">Thank you, my queen! We've received your order and delivery details. We'll be in touch soon. 👑</p>
+        <button class="btn-primary" style="width:100%;border:none" onclick="closePostPayment()">Continue Shopping</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY ═══════════════════════════════════════════════ -->
+  <div class="search-overlay" id="searchOverlay" role="search">
+    <button class="search-close-btn" onclick="closeSearch()" aria-label="Close search">✕</button>
+    <div class="search-box">
+      <label>Search our collection</label>
+      <input type="text" id="searchInput" placeholder="e.g. Floral Dress, Satin Top…" autocomplete="off" />
+      <p class="search-results-count" id="searchCount"></p>
+      <div class="search-hints" id="searchHints">
+        <!-- Category hint tags built dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER ══════════════════════════════════════════════ -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- BACK TO TOP ══════════════════════════════════════════════════ -->
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+  <!-- FLOATING WHATSAPP BUTTON ═════════════════════════════════════ -->
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat with us on WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- MOBILE BOTTOM NAV ════════════════════════════════════════════ -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <ul>
+      <li>
+        <button class="active" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+          <span class="bn-icon">🏠</span>Home
+        </button>
+      </li>
+      <li>
+        <button onclick="scrollToSection('products')">
+          <span class="bn-icon">👗</span>Shop
+        </button>
+      </li>
+      <li>
+        <button onclick="openWishlistPanel()">
+          <span class="bn-icon">♡<span class="bn-badge" id="bnWishlistBadge" style="display:none">0</span></span>Wishlist
+        </button>
+      </li>
+      <li>
+        <button onclick="openCart()">
+          <span class="bn-icon">🛍️<span class="bn-badge" id="bnCartBadge">0</span></span>Cart
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════════
+       JAVASCRIPT
+  ════════════════════════════════════════════════════════════════ -->
+  <script>
+
+  // ╔═══════════════════════════════════════════════════════════════╗
+  // ║  ★ SETTINGS — EDIT THESE OR USE THE ADMIN PANEL (/admin.html) ║
+  // ╠═══════════════════════════════════════════════════════════════╣
+  // ║  All settings here can be overridden from the Admin panel.    ║
+  // ║  Admin panel writes to localStorage and takes priority.       ║
+  // ╚═══════════════════════════════════════════════════════════════╝
+  const SETTINGS = {
+    // ▼ PASTE YOUR GOOGLE SHEETS CSV LINK HERE ▼
+    csvUrl: "https://docs.google.com/spreadsheets/d/e/2PACX-1vR9a5ROp9IVB9ykk-K3lUO9tGBSlDJNjZLFeIaKlm2BsLJNnyhe0dOU1gPHQtwOvYB7TIVHyXmI1XYR/pub?output=csv",
+
+    // ── WA_NUMBER: Country code + number, no + or spaces ──────────
+    waNumber: "2348039567566",
+
+    // ── Paystack Public Key ────────────────────────────────────────
+    paystackKey: "pk_live_5c20f68e16b9e84dd02a0bd49263c41fdedac87c",
+
+    // ── Business Logo ──────────────────────────────────────────────
+    logoUrl: "https://res.cloudinary.com/dqbdcvsmr/image/upload/v1779233956/Logo_hyry63.png",
+
+    // ── Formspree endpoints ────────────────────────────────────────
+    ordersEndpoint:     "https://formspree.io/f/xqejeglr",
+    newsletterEndpoint: "https://formspree.io/f/mojbjpne",
+
+    // ── Announcement bar text ─────────────────────────────────────
+    announcementText: "✦ Free delivery on orders over ₦70,000 · New arrivals every week ✦",
+
+    // ── Shipping rates (₦) ────────────────────────────────────────
+    shippingKaduna:         1500,
+    shippingOther:          3500,
+    freeShippingThreshold:  70000,
+
+    // ── Demo coupon codes (edit or add more) ──────────────────────
+    coupons: [
+      { code: "QUEEN10", type: "percent", value: 10, label: "10% Off" },
+      { code: "FREESHIP", type: "free_shipping", value: 0, label: "Free Shipping" }
+    ]
+  };
+
+  // ── Apply admin settings from localStorage (admin panel writes here) ──
+  (function applyAdminSettings() {
+    try {
+      const saved = JSON.parse(localStorage.getItem("tc_settings") || "{}");
+      Object.keys(saved).forEach(k => { if (saved[k] !== undefined && saved[k] !== "") SETTINGS[k] = saved[k]; });
+    } catch(e) {}
+
+    // Update announcement bar
+    const bar = document.getElementById("announcementBar");
+    if (bar && SETTINGS.announcementText) bar.textContent = SETTINGS.announcementText;
+
+    // Update all WA links
+    const waHref = `https://wa.me/${SETTINGS.waNumber}`;
+    ["waFloat","footerWA","footerWALink","promiseWABtn"].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) el.href = waHref;
+    });
+    document.getElementById("waCheckoutBtn").href = waHref;
+  })();
+
+  // ── STATE ──────────────────────────────────────────────────────
+  let allProducts        = [];
+  let filteredProducts   = [];
+  let cart               = JSON.parse(localStorage.getItem("tc_cart") || "[]");
+  let wishlist           = JSON.parse(localStorage.getItem("tc_wishlist") || "[]");
+  let activeFilter       = "all";
+  let activeSort         = "default";
+  let activeCoupon       = null;
+  let chosenDeliveryType = "";
+  let currentPayRef      = "";
+
+  // ── SAVE HELPERS ───────────────────────────────────────────────
+  function saveCart()     { localStorage.setItem("tc_cart",     JSON.stringify(cart));     }
+  function saveWishlist() { localStorage.setItem("tc_wishlist", JSON.stringify(wishlist)); }
+
+  // ── LOGO INIT ──────────────────────────────────────────────────
+  (function initLogo() {
+    const url = SETTINGS.logoUrl;
+    if (!url) return;
+    const navLogo = document.getElementById("navLogo");
+    if (navLogo) {
+      navLogo.innerHTML = `<img src="${url}" alt="Teema's Collections" class="logo-img" />`;
+      navLogo.style.cssText = "display:flex;align-items:center;padding:0";
+    }
+    const footerLogo = document.getElementById("footerLogo");
+    if (footerLogo) {
+      footerLogo.innerHTML = `<img src="${url}" alt="Teema's Collections" class="logo-img-footer" />`;
+      footerLogo.className = "";
+    }
+  })();
+
+  // ── DARK MODE ──────────────────────────────────────────────────
+  (function initDarkMode() {
+    if (localStorage.getItem("tc_theme") === "dark") applyDark(true, false);
+  })();
+
+  function applyDark(isDark, save = true) {
+    document.getElementById("htmlRoot").classList.toggle("dark", isDark);
+    const icons = [document.getElementById("darkToggleBtn"), document.getElementById("mobileThemeBtn")];
+    icons[0].textContent = isDark ? "☀️" : "🌙";
+    icons[1].textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
+    if (save) localStorage.setItem("tc_theme", isDark ? "dark" : "light");
+  }
+
+  function toggleDarkMode() {
+    const isDark = !document.getElementById("htmlRoot").classList.contains("dark");
+    applyDark(isDark);
+  }
+
+  // ── TOAST SYSTEM ───────────────────────────────────────────────
+  function toast(msg, type = "info", duration = 3500) {
+    const icons = { success: "✅", error: "❌", warning: "⚠️", info: "💜" };
+    const el = document.createElement("div");
+    el.className = `toast ${type}`;
+    el.innerHTML = `<span class="toast-icon">${icons[type]||"💜"}</span><span class="toast-msg">${msg}</span><button class="toast-dismiss" onclick="dismissToast(this)">✕</button>`;
+    document.getElementById("toastContainer").appendChild(el);
+    setTimeout(() => {
+      el.classList.add("hiding");
+      setTimeout(() => el.remove(), 300);
+    }, duration);
+  }
+  function dismissToast(btn) {
+    const t = btn.closest(".toast");
+    if (t) { t.classList.add("hiding"); setTimeout(() => t.remove(), 300); }
+  }
+
+  // ── PARSE CSV ──────────────────────────────────────────────────
+  function parseLine(line) {
+    const cols = []; let inQ = false, cur = "";
+    for (const ch of line) {
+      if (ch === '"') { inQ = !inQ; }
+      else if (ch === ',' && !inQ) { cols.push(cur); cur = ""; }
+      else cur += ch;
+    }
+    cols.push(cur);
+    return cols;
+  }
+
+  function parseCSV(text) {
+    const lines = text.trim().split(/\r?\n/);
+    if (lines.length < 2) return [];
+    const headers = parseLine(lines[0]).map(h => h.replace(/^"|"$/g,"").toLowerCase().trim());
+    return lines.slice(1).map(line => {
+      const cols = parseLine(line);
+      const obj  = {};
+      headers.forEach((h, i) => { obj[h] = (cols[i] || "").replace(/^"|"$/g,"").trim(); });
+      return obj;
+    }).filter(p => p.name && p.name.length > 0);
+  }
+
+  // ── LOAD PRODUCTS ──────────────────────────────────────────────
+  // Priority: 1) Admin products (tc_products localStorage)
+  //           2) CSV URL
+  //           3) Demo products
+  async function loadProducts() {
+    // Check admin products first
+    try {
+      const adminProds = JSON.parse(localStorage.getItem("tc_products") || "[]");
+      if (adminProds.length > 0) {
+        allProducts = adminProds;
+        renderProducts(applySort(allProducts));
+        buildFilterButtons();
+        buildSearchHints();
+        return;
+      }
+    } catch(e) {}
+
+    // Try CSV
+    const url = SETTINGS.csvUrl;
+    if (!url || url.trim() === "" || url.includes("PASTE_YOUR")) { showDemo(); return; }
+    try {
+      const res = await fetch(url + "&t=" + Date.now());
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const text = await res.text();
+      const products = parseCSV(text);
+      if (products.length === 0) throw new Error("No products");
+      allProducts = products;
+      renderProducts(applySort(allProducts));
+      buildFilterButtons();
+      buildSearchHints();
+    } catch (e1) {
+      console.warn("Direct CSV failed:", e1.message, "— trying proxy…");
+      try {
+        const proxyURL = "https://api.allorigins.win/get?url=" + encodeURIComponent(url);
+        const res  = await fetch(proxyURL);
+        const json = await res.json();
+        const products = parseCSV(json.contents);
+        if (products.length === 0) throw new Error("Empty via proxy");
+        allProducts = products;
+        renderProducts(applySort(allProducts));
+        buildFilterButtons();
+        buildSearchHints();
+      } catch (e2) {
+        console.warn("CSV failed — showing demo:", e2.message);
+        showDemo();
+      }
+    }
+  }
+
+  function showDemo() {
+    allProducts = getDemoProducts();
+    renderProducts(applySort(allProducts));
+    buildFilterButtons();
+    buildSearchHints();
+  }
+
+  // ── DEMO PRODUCTS ──────────────────────────────────────────────
+  function getDemoProducts() {
+    return [
+      { name:"Floral Wrap Top",          price:"8500",  description:"Effortlessly elegant wrap silhouette in soft floral fabric.",       category:"Tops",     image:"https://res.cloudinary.com/dqbdcvsmr/image/upload/IMG_4328_yf7ce0.jpg",                                              status:"Available", sizes:"S,M,L,XL" },
+      { name:"Elite Satin Cami Top",     price:"4200",  description:"A curated gem — satin finish for a luxe everyday look.",             category:"Tops",     image:"https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(2).jpeg",                   status:"Available", sizes:"XS,S,M" },
+      { name:"High-Waist Pleated Skirt", price:"6500",  description:"Feminine pleated silhouette — pairs perfectly with any fitted top.", category:"Skirts",   image:"https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(4).jpeg",                   status:"Available", sizes:"S,M,L" },
+      { name:"Classic Wide-Leg Trousers",price:"11500", description:"Power dressing made effortless. Wide-leg cut for every queen.",      category:"Trousers", image:"https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.43.jpeg",                          status:"Available", sizes:"M,L,XL" },
+      { name:"Velvet Evening Gown",      price:"9800",  description:"Statement evening wear with a regal velvet finish.",                category:"Dresses",  image:"https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44.jpeg",                          status:"Sold Out",  sizes:"S,M" },
+      { name:"Regal Wrap Dress",         price:"9800",  description:"Statement evening wear with a regal velvet finish.",                category:"Dresses",  image:"https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44.jpeg",                          status:"Available", sizes:"S,M,L" },
+      { name:"Soft Linen Oversized Top", price:"3800",  description:"Breathable linen top for slow, luxurious mornings.",               category:"Tops",     image:"https://teemahscollection.netlify.app/WhatsApp%20Image%202026-04-13%20at%2011.51.44%20(3).jpeg",                   status:"Available", sizes:"One Size" },
+    ];
+  }
+
+  // ── BUILD FILTER BUTTONS ───────────────────────────────────────
+  function buildFilterButtons() {
+    const uniqueCats = ["all", ...new Set(allProducts.map(p => p.category).filter(Boolean))];
+    document.getElementById("filterButtons").innerHTML = uniqueCats.map(c => `
+      <button
+        class="filter-btn${c === activeFilter ? " active" : ""}"
+        onclick="filterProducts('${c.replace(/'/g,"\\'")}');"
+        data-filter="${c}">
+        ${c === "all" ? "All Pieces" : c}
+      </button>`
+    ).join("");
+  }
+
+  function buildSearchHints() {
+    const cats = [...new Set(allProducts.map(p => p.category).filter(Boolean))];
+    document.getElementById("searchHints").innerHTML = cats.map(c =>
+      `<button class="search-hint-tag" onclick="quickSearchCat('${c}')">${c}</button>`
+    ).join("");
+  }
+
+  // ── RENDER PRODUCTS ────────────────────────────────────────────
+  function renderProducts(products) {
+    const grid = document.getElementById("productsGrid");
+    if (!products || products.length === 0) {
+      grid.innerHTML = `<div class="no-products">No pieces in this collection yet, my queens 💜</div>`;
+      return;
+    }
+    grid.innerHTML = products.map((p) => {
+      const sold      = (p.status || "").toLowerCase().includes("sold");
+      const rawPrice  = (p.price || "").toString().replace(/[^0-9.]/g, "");
+      const price     = rawPrice ? `₦${Number(rawPrice).toLocaleString()}` : "";
+      const imgSrc    = p.image || p.image_link || p.imagelink || p.img || "";
+      const waMsg     = encodeURIComponent(`Hey my queen 👑 I'm interested in *${p.name}* ${price ? `(${price})` : ""}. Please confirm availability. 💜`);
+      const safeData  = encodeURIComponent(JSON.stringify(p));
+      const isWished  = wishlist.includes(p.name);
+      const sizes     = (p.sizes || "").split(",").map(s=>s.trim()).filter(Boolean);
+
+      return `<article class="product-card" data-category="${(p.category||"").replace(/"/g,"")}">
+        <div class="product-image-wrap">
+          ${imgSrc
+            ? `<img src="${imgSrc}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/400x500/F0E8FA/8B5CC8?text=Teema'" />`
+            : `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--purple-light);font-style:italic;font-family:'Cormorant Garamond',serif;padding:2rem;text-align:center;">No image yet</div>`}
+          <span class="product-badge${sold?" sold":""}">${sold?"Sold Out":"New In"}</span>
+          <button class="wishlist-btn${isWished?" active":""}" onclick="toggleWishlist('${p.name.replace(/'/g,"\\'")}',this)" aria-label="${isWished?'Remove from wishlist':'Add to wishlist'}" title="Wishlist">${isWished?"♥":"♡"}</button>
+          <div class="product-actions">
+            ${!sold ? `
+              <button class="btn-buy" onclick="addToCartData(this)" data-product="${safeData}">🛍️ Add to Cart</button>
+              <a class="btn-wa" href="https://wa.me/${SETTINGS.waNumber}?text=${waMsg}" target="_blank" rel="noopener">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Order via WhatsApp
+              </a>` :
+            `<button class="btn-buy" style="opacity:0.5;cursor:not-allowed" disabled>Sold Out</button>`}
+          </div>
+          <button class="quick-view-trigger" onclick="openQuickView('${safeData}')">Quick View</button>
+        </div>
+        <div class="product-info">
+          ${p.category ? `<p class="product-category">${p.category}</p>` : ""}
+          <h3 class="product-name">${p.name}</h3>
+          ${price ? `<p class="product-price">${price}</p>` : ""}
+          ${p.description ? `<p class="product-desc">${p.description}</p>` : ""}
+          ${sizes.length ? `<div class="product-sizes">${sizes.map(s=>`<span class="size-chip">${s}</span>`).join("")}</div>` : ""}
+        </div>
+      </article>`;
+    }).join("");
+  }
+
+  // ── SORT ───────────────────────────────────────────────────────
+  function applySort(arr) {
+    const sorted = [...arr];
+    switch (activeSort) {
+      case "price-asc":  return sorted.sort((a,b) => parsePrice(a) - parsePrice(b));
+      case "price-desc": return sorted.sort((a,b) => parsePrice(b) - parsePrice(a));
+      case "name-asc":   return sorted.sort((a,b) => (a.name||"").localeCompare(b.name||""));
+      case "available":  return sorted.sort((a,b) => {
+        const aS = (a.status||"").toLowerCase().includes("sold") ? 1 : 0;
+        const bS = (b.status||"").toLowerCase().includes("sold") ? 1 : 0;
+        return aS - bS;
+      });
+      default: return sorted;
+    }
+  }
+
+  function parsePrice(p) { return Number((p.price||"0").toString().replace(/[^0-9.]/g,"")) || 0; }
+
+  function sortProducts(val) {
+    activeSort = val;
+    const base = activeFilter === "all" ? allProducts : allProducts.filter(p => (p.category||"").toLowerCase() === activeFilter.toLowerCase());
+    renderProducts(applySort(base));
+  }
+
+  // ── FILTER ─────────────────────────────────────────────────────
+  function filterProducts(category) {
+    activeFilter = category;
+    document.querySelectorAll(".filter-btn").forEach(b =>
+      b.classList.toggle("active", b.dataset.filter === category)
+    );
+    closeSearch();
+    const filtered = category === "all"
+      ? allProducts
+      : allProducts.filter(p => (p.category||"").toLowerCase() === category.toLowerCase());
+    renderProducts(applySort(filtered));
+    scrollToSection("products");
+  }
+
+  // ── SEARCH ─────────────────────────────────────────────────────
+  function openSearch() {
+    document.getElementById("searchOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+    setTimeout(() => document.getElementById("searchInput").focus(), 150);
+  }
+  function closeSearch() {
+    document.getElementById("searchOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+    document.getElementById("searchInput").value = "";
+    document.getElementById("searchCount").textContent = "";
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("searchInput").addEventListener("input", function() {
+      const q = this.value.trim().toLowerCase();
+      if (!q) { document.getElementById("searchCount").textContent = ""; return; }
+      const results = allProducts.filter(p =>
+        (p.name||"").toLowerCase().includes(q) ||
+        (p.category||"").toLowerCase().includes(q) ||
+        (p.description||"").toLowerCase().includes(q)
+      );
+      document.getElementById("searchCount").textContent = results.length
+        ? `${results.length} piece${results.length > 1 ? "s" : ""} found`
+        : "No pieces found for that search";
+    });
+
+    document.getElementById("searchInput").addEventListener("keydown", function(e) {
+      if (e.key === "Enter") {
+        const q = this.value.trim().toLowerCase();
+        if (!q) return;
+        activeFilter = "all";
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        const results = allProducts.filter(p =>
+          (p.name||"").toLowerCase().includes(q) ||
+          (p.category||"").toLowerCase().includes(q) ||
+          (p.description||"").toLowerCase().includes(q)
+        );
+        renderProducts(applySort(results));
+        closeSearch();
+        scrollToSection("products");
+        if (results.length === 0) toast("No pieces found, my queen 💜 Try another search.", "info");
+        else toast(`Found ${results.length} piece${results.length>1?"s":""} matching "${this.value.trim()}" 💜`, "success");
+      }
+      if (e.key === "Escape") closeSearch();
+    });
+  });
+
+  function quickSearchCat(cat) {
+    document.getElementById("searchInput").value = cat;
+    filterProducts(cat);
+    closeSearch();
+  }
+
+  // ── SCROLL HELPER ──────────────────────────────────────────────
+  function scrollToSection(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // ── WISHLIST ───────────────────────────────────────────────────
+  function toggleWishlist(name, btn) {
+    const idx = wishlist.indexOf(name);
+    if (idx === -1) {
+      wishlist.push(name);
+      if (btn) { btn.classList.add("active"); btn.textContent = "♥"; }
+      toast(`Added to wishlist 💜`, "success");
+    } else {
+      wishlist.splice(idx, 1);
+      if (btn) { btn.classList.remove("active"); btn.textContent = "♡"; }
+      toast(`Removed from wishlist`, "info");
+    }
+    saveWishlist();
+    updateWishlistUI();
+  }
+
+  function updateWishlistUI() {
+    const count = wishlist.length;
+    const wc = document.getElementById("wishlistCount");
+    if (wc) { wc.textContent = count; wc.style.display = count > 0 ? "flex" : "none"; }
+    const bnW = document.getElementById("bnWishlistBadge");
+    if (bnW) { bnW.textContent = count; bnW.style.display = count > 0 ? "flex" : "none"; }
+  }
+
+  function openWishlistPanel() {
+    if (wishlist.length === 0) { toast("Your wishlist is empty, my queen! Add pieces with the ♡ button 💜", "info"); return; }
+    const items = allProducts.filter(p => wishlist.includes(p.name));
+    if (items.length === 0) { toast("Your wishlist is empty 💜", "info"); return; }
+    // Render wishlist as quick-view style panel reusing cart panel
+    const cartItems = document.getElementById("cartItems");
+    const cartEl = document.getElementById("cartSidebar");
+    const hdr = document.querySelector("#cartSidebar .cart-header h3");
+    hdr.textContent = "Your Wishlist 💜";
+    cartItems.innerHTML = items.map(p => {
+      const imgSrc  = p.image || p.image_link || "";
+      const rawP    = (p.price||"").toString().replace(/[^0-9.]/g,"");
+      const price   = rawP ? `₦${Number(rawP).toLocaleString()}` : "";
+      const safeD   = encodeURIComponent(JSON.stringify(p));
+      return `<div class="cart-item" style="grid-template-columns:72px 1fr">
+        <img class="cart-item-img" src="${imgSrc}" alt="${p.name}" onerror="this.src='https://placehold.co/80x100/F0E8FA/8B5CC8?text=TC'" />
+        <div class="cart-item-info">
+          <h4>${p.name}</h4>
+          <p class="cat">${p.category||""}</p>
+          <div class="cart-item-row">
+            <span class="cart-item-price">${price}</span>
+            <button onclick="addToCartData2('${safeD}')" style="background:var(--purple);color:#fff;border:none;padding:0.3rem 0.7rem;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;cursor:pointer;">Add to Cart</button>
+          </div>
+          <button class="cart-item-remove" onclick="removeWishlistItem('${p.name.replace(/'/g,"\\'")}',this)">✕ Remove</button>
+        </div>
+      </div>`;
+    }).join("");
+    document.querySelector(".cart-footer").style.display = "none";
+    cartEl.classList.add("open");
+    document.getElementById("cartOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function removeWishlistItem(name) {
+    const idx = wishlist.indexOf(name);
+    if (idx > -1) { wishlist.splice(idx,1); saveWishlist(); updateWishlistUI(); }
+    openWishlistPanel();
+  }
+
+  // ── CART ───────────────────────────────────────────────────────
+  function addToCartData(btn) {
+    try {
+      const product  = JSON.parse(decodeURIComponent(btn.getAttribute("data-product")));
+      addProduct(product);
+    } catch(e) { console.error("addToCartData error:", e); }
+  }
+  function addToCartData2(safeData) {
+    try {
+      const product = JSON.parse(decodeURIComponent(safeData));
+      addProduct(product);
+      closeCart();
+      openCart(); // re-open cart
+    } catch(e) {}
+  }
+  function addProduct(product) {
+    const existing = cart.find(i => i.name === product.name);
+    if (existing) existing.qty++;
+    else cart.push({ ...product, qty: 1 });
+    saveCart();
+    updateCartUI();
+    // Restore cart header if it was showing wishlist
+    const hdr = document.querySelector("#cartSidebar .cart-header h3");
+    if (hdr) hdr.textContent = "Your Cart";
+    document.querySelector(".cart-footer").style.display = "";
+    openCart();
+    const countEl = document.getElementById("cartCount");
+    if (countEl) { countEl.classList.add("bump"); setTimeout(() => countEl.classList.remove("bump"), 300); }
+    toast(`${product.name} added to cart 🛍️`, "success");
+  }
+
+  function removeFromCart(name) {
+    cart = cart.filter(i => i.name !== name);
+    saveCart();
+    updateCartUI();
+  }
+
+  function updateQty(name, delta) {
+    const item = cart.find(i => i.name === name);
+    if (!item) return;
+    item.qty = Math.max(0, item.qty + delta);
+    if (item.qty === 0) cart = cart.filter(i => i.name !== name);
+    saveCart();
+    updateCartUI();
+  }
+
+  function updateCartUI() {
+    // Reset header
+    const hdr = document.querySelector("#cartSidebar .cart-header h3");
+    if (hdr) hdr.textContent = "Your Cart";
+    const footer = document.querySelector(".cart-footer");
+    if (footer) footer.style.display = "";
+
+    const count = cart.reduce((a, i) => a + i.qty, 0);
+    document.getElementById("cartCount").textContent = count;
+    const bnC = document.getElementById("bnCartBadge");
+    if (bnC) bnC.textContent = count;
+
+    const itemsEl = document.getElementById("cartItems");
+    if (cart.length === 0) {
+      itemsEl.innerHTML = `<div class="cart-empty"><div class="cart-empty-icon">🛍️</div><p>Your cart is empty, my queen 💜</p></div>`;
+    } else {
+      itemsEl.innerHTML = cart.map(item => {
+        const imgSrc = item.image || item.image_link || "";
+        const price  = Number((item.price||"0").toString().replace(/[^0-9.]/g,"")) || 0;
+        const safeName = item.name.replace(/'/g,"\\'");
+        return `<div class="cart-item">
+          <img class="cart-item-img" src="${imgSrc}" alt="${item.name}" onerror="this.src='https://placehold.co/72x90/F0E8FA/8B5CC8?text=TC'" />
+          <div class="cart-item-info">
+            <h4>${item.name}</h4>
+            <p class="cat">${item.category||""}</p>
+            <div class="cart-item-row">
+              <div class="qty-controls">
+                <button class="qty-btn" onclick="updateQty('${safeName}',-1)">−</button>
+                <span class="qty-num">${item.qty}</span>
+                <button class="qty-btn" onclick="updateQty('${safeName}',1)">+</button>
+              </div>
+              <span class="cart-item-price">₦${(price*item.qty).toLocaleString()}</span>
+            </div>
+            <button class="cart-item-remove" onclick="removeFromCart('${safeName}')">✕ Remove</button>
+          </div>
+        </div>`;
+      }).join("");
+    }
+    updateCartTotals();
+    updateWACheckoutLink();
+  }
+
+  function updateCartTotals() {
+    const subtotal = cart.reduce((a,i) => a + (Number((i.price||"0").toString().replace(/[^0-9.]/g,""))||0)*i.qty, 0);
+    const zone = (document.getElementById("shippingZone")||{}).value || "";
+    let shipping = 0;
+    let shippingLabel = "—";
+    if (subtotal >= SETTINGS.freeShippingThreshold) {
+      shipping = 0; shippingLabel = "Free 🎉";
+    } else if (zone === "kaduna") {
+      shipping = SETTINGS.shippingKaduna; shippingLabel = `₦${SETTINGS.shippingKaduna.toLocaleString()}`;
+    } else if (zone === "other") {
+      shipping = SETTINGS.shippingOther; shippingLabel = `₦${SETTINGS.shippingOther.toLocaleString()}`;
+    }
+
+    let discount = 0;
+    if (activeCoupon) {
+      if (activeCoupon.type === "percent") discount = Math.round(subtotal * activeCoupon.value / 100);
+      else if (activeCoupon.type === "free_shipping") { shipping = 0; shippingLabel = "Free 🎉"; }
+    }
+
+    const total = Math.max(0, subtotal - discount + shipping);
+
+    const sub  = document.getElementById("cartSubtotal");
+    const shp  = document.getElementById("cartShippingDisplay");
+    const tot  = document.getElementById("cartTotal");
+    const dr   = document.getElementById("discountRow");
+    const dc   = document.getElementById("cartDiscount");
+    if (sub) sub.textContent = `₦${subtotal.toLocaleString()}`;
+    if (shp) shp.textContent = shippingLabel;
+    if (tot) tot.textContent = `₦${total.toLocaleString()}`;
+    if (dr)  dr.style.display = discount > 0 ? "flex" : "none";
+    if (dc)  dc.textContent = `-₦${discount.toLocaleString()}`;
+  }
+
+  function updateWACheckoutLink() {
+    if (cart.length === 0) return;
+    const items = cart.map(i => `• ${i.name} (x${i.qty}) — ₦${(Number((i.price||"0").toString().replace(/[^0-9.]/g,""))*i.qty).toLocaleString()}`).join("%0A");
+    const total = cart.reduce((a,i) => a+(Number((i.price||"0").toString().replace(/[^0-9.]/g,""))||0)*i.qty,0);
+    const msg = encodeURIComponent(`Hey my queen 👑 I'd like to place an order:\n\n${cart.map(i=>`• ${i.name} (x${i.qty}) — ₦${(Number((i.price||"0").toString().replace(/[^0-9.]/g,""))*i.qty).toLocaleString()}`).join("\n")}\n\n*Total: ₦${total.toLocaleString()}*\n\nPlease confirm availability and delivery. 💜`);
+    const btn = document.getElementById("waCheckoutBtn");
+    if (btn) btn.href = `https://wa.me/${SETTINGS.waNumber}?text=${msg}`;
+  }
+
+  // ── COUPON ─────────────────────────────────────────────────────
+  function applyCoupon() {
+    const code = (document.getElementById("couponInput").value||"").trim().toUpperCase();
+    if (!code) { toast("Please enter a discount code, my queen 💜", "warning"); return; }
+    const found = SETTINGS.coupons.find(c => c.code === code);
+    if (!found) { toast(`"${code}" is not a valid code, my queen 💜`, "error"); return; }
+    activeCoupon = found;
+    document.getElementById("couponLabel").textContent = `(${found.label})`;
+    toast(`Code "${code}" applied — ${found.label}! 🎉`, "success");
+    updateCartTotals();
+  }
+
+  function openCart() {
+    // Restore cart view
+    const hdr = document.querySelector("#cartSidebar .cart-header h3");
+    if (hdr) hdr.textContent = "Your Cart";
+    const footer = document.querySelector(".cart-footer");
+    if (footer) footer.style.display = "";
+    document.getElementById("cartSidebar").classList.add("open");
+    document.getElementById("cartOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeCart() {
+    document.getElementById("cartSidebar").classList.remove("open");
+    document.getElementById("cartOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  // ── QUICK VIEW MODAL ───────────────────────────────────────────
+  function openQuickView(safeData) {
+    try {
+      const p        = JSON.parse(decodeURIComponent(safeData));
+      const sold     = (p.status||"").toLowerCase().includes("sold");
+      const rawPrice = (p.price||"").toString().replace(/[^0-9.]/g,"");
+      const price    = rawPrice ? `₦${Number(rawPrice).toLocaleString()}` : "";
+      const imgSrc   = p.image || p.image_link || p.img || "";
+      const sizes    = (p.sizes||"").split(",").map(s=>s.trim()).filter(Boolean);
+      const waMsg    = encodeURIComponent(`Hey my queen 👑 I'm interested in *${p.name}* ${price ? `(${price})` : ""}. Please confirm availability. 💜`);
+
+      document.getElementById("quickViewBox").innerHTML = `
+        <div class="qv-image">
+          <button class="qv-close" onclick="closeQuickView()" aria-label="Close">✕</button>
+          ${imgSrc ? `<img src="${imgSrc}" alt="${p.name}" />` : `<div style="min-height:400px;display:flex;align-items:center;justify-content:center;color:var(--purple-light);font-style:italic;font-family:'Cormorant Garamond',serif">No image</div>`}
+          ${sold ? `<span class="product-badge sold">Sold Out</span>` : `<span class="product-badge">New In</span>`}
+        </div>
+        <div class="qv-body">
+          ${p.category ? `<p class="qv-cat">${p.category}</p>` : ""}
+          <h2 class="qv-name">${p.name}</h2>
+          ${price ? `<p class="qv-price">${price}</p>` : ""}
+          ${p.description ? `<p class="qv-desc">${p.description}</p>` : ""}
+          ${sizes.length ? `<div class="qv-sizes">
+            <label>Available Sizes</label>
+            <div class="qv-size-options">
+              ${sizes.map((s,i) => `<button class="qv-size-opt${i===0?" active":""}" onclick="selectQVSize(this)">${s}</button>`).join("")}
+            </div>
+          </div>` : ""}
+          <div class="qv-actions">
+            ${!sold
+              ? `<button class="btn-buy" style="width:100%;border:none" onclick="addToCartData(this);closeQuickView()" data-product="${safeData}">🛍️ Add to Cart</button>
+                 <a class="btn-wa" style="width:100%;text-decoration:none" href="https://wa.me/${SETTINGS.waNumber}?text=${waMsg}" target="_blank" rel="noopener">
+                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                   Order via WhatsApp
+                 </a>`
+              : `<button class="btn-buy" style="opacity:0.5;cursor:not-allowed;width:100%;border:none" disabled>Sold Out</button>`
+            }
+            <button onclick="toggleWishlist('${p.name.replace(/'/g,"\\'")}',null);updateCardWishlistState('${p.name.replace(/'/g,"\\'")}');" style="background:transparent;border:1px solid var(--border);color:var(--text-muted);padding:0.8rem;font-family:'Jost',sans-serif;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;cursor:pointer;width:100%;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--purple)';this.style.color='var(--purple)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--text-muted)'">${wishlist.includes(p.name)?"♥ Wishlisted":"♡ Save to Wishlist"}</button>
+          </div>
+        </div>`;
+
+      document.getElementById("quickViewOverlay").classList.add("open");
+      document.body.style.overflow = "hidden";
+      trackRecentlyViewed(p);
+    } catch(e) { console.error("quickView error:", e); }
+  }
+
+  function selectQVSize(btn) {
+    btn.closest(".qv-size-options").querySelectorAll(".qv-size-opt").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+  }
+
+  function closeQuickView() {
+    document.getElementById("quickViewOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  function handleQVOverlayClick(e) {
+    if (e.target === document.getElementById("quickViewOverlay")) closeQuickView();
+  }
+
+  function updateCardWishlistState(name) {
+    // Update all wishlist buttons on the page for this product
+    const cards = document.querySelectorAll(".product-card");
+    cards.forEach(card => {
+      const btn = card.querySelector(".wishlist-btn");
+      const nameEl = card.querySelector(".product-name");
+      if (btn && nameEl && nameEl.textContent === name) {
+        const isWished = wishlist.includes(name);
+        btn.classList.toggle("active", isWished);
+        btn.textContent = isWished ? "♥" : "♡";
+      }
+    });
+  }
+
+  // ── RECENTLY VIEWED ────────────────────────────────────────────
+  function trackRecentlyViewed(product) {
+    let viewed = JSON.parse(localStorage.getItem("tc_viewed") || "[]");
+    viewed = viewed.filter(p => p.name !== product.name);
+    viewed.unshift(product);
+    viewed = viewed.slice(0, 8);
+    localStorage.setItem("tc_viewed", JSON.stringify(viewed));
+    renderRecentlyViewed(viewed);
+  }
+
+  function renderRecentlyViewed(items) {
+    if (!items || items.length === 0) return;
+    const section = document.getElementById("recentlyViewedSection");
+    const track   = document.getElementById("rvTrack");
+    if (!section || !track) return;
+    section.style.display = "block";
+    track.innerHTML = items.map(p => {
+      const imgSrc   = p.image || p.image_link || "";
+      const safeData = encodeURIComponent(JSON.stringify(p));
+      return `<div class="rv-item" onclick="openQuickView('${safeData}')">
+        <img src="${imgSrc}" alt="${p.name}" loading="lazy" onerror="this.src='https://placehold.co/160x200/F0E8FA/8B5CC8?text=TC'" />
+        <p>${p.name}</p>
+      </div>`;
+    }).join("");
+  }
+
+  // ── PAYSTACK CHECKOUT ──────────────────────────────────────────
+  function initiateCheckout() {
+    if (cart.length === 0) { toast("Your cart is empty, my queen! 💜", "warning"); return; }
+
+    const subtotal   = cart.reduce((a,i) => a + (Number((i.price||"0").toString().replace(/[^0-9.]/g,""))||0)*i.qty, 0);
+    const zone       = (document.getElementById("shippingZone")||{}).value || "";
+    let shipping     = subtotal >= SETTINGS.freeShippingThreshold ? 0 : (zone === "kaduna" ? SETTINGS.shippingKaduna : zone === "other" ? SETTINGS.shippingOther : 0);
+    let discount     = 0;
+    if (activeCoupon) {
+      if (activeCoupon.type === "percent") discount = Math.round(subtotal * activeCoupon.value / 100);
+      else if (activeCoupon.type === "free_shipping") shipping = 0;
+    }
+    const total      = Math.max(0, subtotal - discount + shipping);
+    const itemsSummary = cart.map(i => `${i.name} x${i.qty}`).join(", ");
+
+    if (!SETTINGS.paystackKey || SETTINGS.paystackKey.includes("xxxxx")) {
+      toast("⚠️ Paystack key not configured. Opening WhatsApp checkout…", "warning");
+      checkoutWhatsApp(); return;
+    }
+
+    const handler = PaystackPop.setup({
+      key:      SETTINGS.paystackKey,
+      email:    "customer@teemascollections.com",
+      amount:   total * 100,
+      currency: "NGN",
+      ref:      "TC_" + Date.now(),
+      metadata: { custom_fields: [{ display_name:"Order Items", variable_name:"order_items", value: itemsSummary }] },
+      callback: function(response) {
+        // Mark purchased products as Sold Out
+        cart.forEach(cartItem => {
+          const match = allProducts.find(p => p.name === cartItem.name);
+          if (match) match.status = "Sold Out";
+        });
+        filterProducts(activeFilter);
+        closeCart();
+        openPostPayment(total, response.reference);
+      },
+      onClose: function() {}
+    });
+    handler.openIframe();
+  }
+
+  function checkoutWhatsApp() {
+    if (cart.length === 0) { toast("Your cart is empty, my queen! 💜", "warning"); return; }
+    const items = cart.map(i => `• ${i.name} (x${i.qty}) — ₦${(Number((i.price||"0").toString().replace(/[^0-9.]/g,""))*i.qty).toLocaleString()}`).join("\n");
+    const total = cart.reduce((a,i) => a + (Number((i.price||"0").toString().replace(/[^0-9.]/g,""))||0)*i.qty, 0);
+    const msg   = encodeURIComponent(`Hey my queen 👑 I'd like to place an order:\n\n${items}\n\n*Total: ₦${total.toLocaleString()}*\n\nPlease confirm availability and delivery details. Thank you! 💜`);
+    window.open(`https://wa.me/${SETTINGS.waNumber}?text=${msg}`, "_blank");
+  }
+
+  // ── POST-PAYMENT FLOW ──────────────────────────────────────────
+  function openPostPayment(total, ref) {
+    currentPayRef = ref || "";
+    chosenDeliveryType = "";
+    document.querySelectorAll(".modal-step").forEach(s => s.classList.remove("active"));
+    document.getElementById("stepChoose").classList.add("active");
+    document.querySelectorAll(".delivery-option").forEach(o => o.classList.remove("selected"));
+    document.getElementById("postPaymentOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closePostPayment() {
+    document.getElementById("postPaymentOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+    cart = []; saveCart(); updateCartUI();
+  }
+
+  function selectDeliveryOption(type) {
+    chosenDeliveryType = type;
+    document.querySelectorAll(".delivery-option").forEach(o => o.classList.remove("selected"));
+    document.getElementById(type === "delivery" ? "optDelivery" : "optPickup").classList.add("selected");
+  }
+
+  function proceedFromChoose() {
+    if (!chosenDeliveryType) { toast("Please choose Delivery or Pickup, my queen 💜", "warning"); return; }
+    document.getElementById("stepChoose").classList.remove("active");
+    if (chosenDeliveryType === "delivery") {
+      document.getElementById("stepDelivery").classList.add("active");
+    } else {
+      const cartSummary = "recent order";
+      const msg = encodeURIComponent(`Hey my queen 👑 I just paid for my order and I'd like to arrange a pickup. Payment Ref: ${currentPayRef}. I'll let you know when I'm coming. 💜`);
+      document.getElementById("pickupWABtn").href = `https://wa.me/${SETTINGS.waNumber}?text=${msg}`;
+      document.getElementById("stepPickup").classList.add("active");
+    }
+  }
+
+  async function submitDelivery() {
+    const name    = document.getElementById("deliveryName").value.trim();
+    const phone   = document.getElementById("deliveryPhone").value.trim();
+    const address = document.getElementById("deliveryAddress").value.trim();
+    const date    = document.getElementById("deliveryDate").value;
+    if (!name || !phone || !address) { toast("Please fill in all required fields, my queen 💜", "warning"); return; }
+
+    const items = cart.map(i => `  • ${i.name} x${i.qty}`).join("\n");
+    const total = cart.reduce((a,i) => a + (Number((i.price||"0").toString().replace(/[^0-9.]/g,""))||0)*i.qty, 0);
+    const msg   = encodeURIComponent(
+      `👑 *NEW ORDER — Teema's Collections*\n\n` +
+      `*Customer:* ${name}\n*Phone:* ${phone}\n*Address:* ${address}\n` +
+      (date ? `*Delivery Date:* ${date}\n` : "") +
+      `\n*Items:*\n${items}\n\n*Total: ₦${total.toLocaleString()}*\n*Payment Ref:* ${currentPayRef}`
+    );
+
+    // Save order locally
+    const orders = JSON.parse(localStorage.getItem("tc_orders") || "[]");
+    orders.push({ id:"ORD_"+Date.now(), name, phone, address, date, items, total, ref: currentPayRef, timestamp: new Date().toISOString(), status:"Pending" });
+    localStorage.setItem("tc_orders", JSON.stringify(orders));
+
+    // Send to Formspree
+    if (SETTINGS.ordersEndpoint) {
+      try {
+        await fetch(SETTINGS.ordersEndpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ type:"order", name, phone, address, delivery_date: date, order_items: items, total, payment_ref: currentPayRef })
+        });
+      } catch(e) { console.warn("Formspree order error:", e); }
+    }
+
+    window.open(`https://wa.me/${SETTINGS.waNumber}?text=${msg}`, "_blank");
+    document.getElementById("stepDelivery").classList.remove("active");
+    document.getElementById("stepSuccess").classList.add("active");
+  }
+
+  // ── INFO MODALS ────────────────────────────────────────────────
+  const INFO_CONTENT = {
+    shipping: {
+      title: "Shipping Information",
+      body: `
+        <h4>Delivery Locations</h4>
+        <p>We deliver across Nigeria. Kaduna orders arrive within 1–2 business days. Other states: 2–5 business days.</p>
+        <h4>Delivery Fees</h4>
+        <p>Kaduna: ₦1,500 flat rate.<br>Other states: ₦3,500 – ₦6,000.<br><strong>Free delivery on orders above ₦70,000.</strong></p>
+        <h4>How to Order</h4>
+        <p>Add items to cart and checkout via Paystack, or message us at <a href="https://wa.me/2348039567566" target="_blank" style="color:var(--purple)">+234 803 956 7566</a>.</p>
+        <h4>Questions?</h4>
+        <p>Chat us on WhatsApp and we'll sort you out, my queen 💜</p>`
+    },
+    returns: {
+      title: "Returns Policy",
+      body: `
+        <h4>Our Promise</h4>
+        <p>We want every queen to love what she receives. If there's an issue, we'll make it right.</p>
+        <h4>Eligibility</h4>
+        <p>Items can be returned or exchanged within <strong>48 hours</strong> of delivery — unworn, unwashed, tags intact.</p>
+        <h4>Non-Returnable</h4>
+        <p>Sale items and "Final Sale" items are not eligible.</p>
+        <h4>How to Return</h4>
+        <p>Message us on WhatsApp at <a href="https://wa.me/2348039567566" target="_blank" style="color:var(--purple)">+234 803 956 7566</a> with your order details and photos within 48 hours.</p>`
+    },
+    sustainability: {
+      title: "Our Sustainability Promise",
+      body: `
+        <h4>Why Thrift?</h4>
+        <p>Luxury thrift is at our heart — affordable AND planet-friendly. Giving garments a second life is powerful.</p>
+        <h4>Our Curation</h4>
+        <p>Every piece is hand-inspected for quality, condition, and style. We don't settle — and neither should you.</p>
+        <h4>Less Waste, More Style</h4>
+        <p>By choosing Teema's Collections, you're shopping with purpose. Thank you, my queen 💜</p>`
+    }
+  };
+
+  function openInfoModal(type) {
+    const content = INFO_CONTENT[type];
+    if (!content) return;
+    document.getElementById("infoModalTitle").textContent = content.title;
+    document.getElementById("infoModalBody").innerHTML   = content.body;
+    document.getElementById("infoModal").classList.add("open");
+    document.getElementById("infoOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeInfoModal() {
+    document.getElementById("infoModal").classList.remove("open");
+    document.getElementById("infoOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  // ── MOBILE NAV ─────────────────────────────────────────────────
+  document.getElementById("hamburgerBtn").addEventListener("click", () => {
+    document.getElementById("mobileNav").classList.add("open");
+    document.getElementById("mobileOverlay").classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+  function closeMobileNav() {
+    document.getElementById("mobileNav").classList.remove("open");
+    document.getElementById("mobileOverlay").classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  // ── NAVBAR SCROLL SHADOW ───────────────────────────────────────
+  window.addEventListener("scroll", () => {
+    document.getElementById("navbar").classList.toggle("scrolled", window.scrollY > 50);
+    document.getElementById("backToTop").classList.toggle("visible", window.scrollY > 400);
+  });
+
+  // ── SCROLL REVEAL ──────────────────────────────────────────────
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("revealed"); revealObserver.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+  // ── NEWSLETTER ─────────────────────────────────────────────────
+  async function subscribeNewsletter() {
+    const email = document.getElementById("newsletterEmail").value.trim();
+    if (!email || !email.includes("@")) { toast("Please enter a valid email, my queen 💜", "warning"); return; }
+
+    const subs = JSON.parse(localStorage.getItem("tc_newsletter") || "[]");
+    if (!subs.includes(email)) { subs.push(email); localStorage.setItem("tc_newsletter", JSON.stringify(subs)); }
+
+    if (SETTINGS.newsletterEndpoint) {
+      try {
+        const res = await fetch(SETTINGS.newsletterEndpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ email, timestamp: new Date().toISOString() })
+        });
+        if (!res.ok) console.warn("Newsletter endpoint error:", res.status);
+      } catch(e) { console.warn("Newsletter failed (saved locally):", e); }
+    }
+
+    toast("Hey my queen 👑 You're on the list! Welcome to Teema's Collections. 💜", "success", 5000);
+    document.getElementById("newsletterEmail").value = "";
+  }
+
+  // ── KEYBOARD SHORTCUTS ─────────────────────────────────────────
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") {
+      closeCart(); closeInfoModal(); closeQuickView(); closeSearch();
+      document.getElementById("postPaymentOverlay").classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    if ((e.ctrlKey || e.metaKey) && e.key === "k") { e.preventDefault(); openSearch(); }
+  });
+
+  // ── INIT ───────────────────────────────────────────────────────
+  updateCartUI();
+  updateWishlistUI();
+  loadProducts();
+
+  // Restore recently viewed from localStorage
+  const rv = JSON.parse(localStorage.getItem("tc_viewed") || "[]");
+  if (rv.length > 0) renderRecentlyViewed(rv);
+
+  </script>
+</body>
+</html>
